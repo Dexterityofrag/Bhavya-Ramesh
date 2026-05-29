@@ -1,0 +1,1541 @@
+# All text in file
+
+- [81:754] **Italiana 400 65.0px #FFFFFF**: Love from the community
+- [102:1031] **Italiana 400 65.0px #FFFFFF**: Subscribe to Newsletter
+- [43:51] **Italiana 400 65.0px #E4638C**: Wear your Subversion
+- [50:83] **Avenir Next 400 16.0px #FFFFFF**: 01 / Our Expression 
+- [50:77] **Avenir Next 400 14.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [72:744] **Avenir Next 400 16.0px #FFFFFF**: 05 / CUSTOMER REVIEW
+- [102:1041] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [102:1045] **Avenir Next 600 16.0px #E4638C**: Services
+- [57:3] **Avenir Next 400 16.0px #FFFFFF**: 02 / What We Make
+- [72:562] **Avenir Next 400 14.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [72:680] **Avenir Next 400 14.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re
+- [I72:557;72:544] **Italiana 400 65.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [72:624] **Avenir Next 400 16.0px #FFFFFF**: 03 / Why We Exist 
+- [72:678] **Avenir Next 400 16.0px #FFFFFF**: 04 / Pick Your Alter Ego
+- [72:626] **Italiana 400 65.0px #FFFFFF**: Built from mythology. Designed for now.
+- [72:645] **Avenir Next 400 14.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [72:654] **Avenir Next 400 14.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [72:657] **Avenir Next 400 14.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [72:686] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [72:685] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I72:705;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [72:710] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [72:711] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I72:713;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [72:731] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [72:732] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I72:734;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [81:750] **Avenir Next 400 14.0px #FFFFFF**: I’ve never owned jewellery that feels this me. It’s not just an accessory, it’s a whole personality.
+- [102:1032] **Avenir Next 400 14.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [102:1042] **Avenir Next 400 14.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [102:1046] **Avenir Next 400 14.0px #FFFFFF**: Search
+- [102:1047] **Avenir Next 400 14.0px #FFFFFF**: Search
+- [102:1067] **Avenir Next 400 14.0px #FFFFFF**: Stocklist
+- [102:1048] **Avenir Next 400 14.0px #FFFFFF**: Jewellery Care And Material
+
+- [102:1068] **Avenir Next 400 14.0px #FFFFFF**: Blogs
+- [102:1049] **Avenir Next 400 14.0px #FFFFFF**: Shipping Policy
+- [102:1050] **Avenir Next 400 14.0px #FFFFFF**: Returns & Exchange Policy
+- [102:1051] **Avenir Next 400 14.0px #FFFFFF**: Contact Us
+- [102:1035] **Avenir Next 400 14.0px #FFFFFF**: EMAIL
+- [81:762] **Avenir Next 500 25.0px #E4638C**: Somya Gupta
+- [81:764] **Avenir Next 400 10.0px #FFFFFF**: Love how it feels rooted but still so different from anything I’ve seen. It’s tradition, but make it bold.
+- [81:765] **Avenir Next 500 16.0px #E4638C**: Sarvi Mehta
+- [81:766] **Avenir Next 400 10.0px #FFFFFF**: Lowkey feels like I’m wearing something from another planet. Obsessed.
+- [81:767] **Avenir Next 500 16.0px #E4638C**: Charu Bhatia
+- [102:1036] **Avenir Next 600 16.0px #FFFFFF**: SUBMIT
+- [102:1038] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [81:903] **Poppins 400 12.0px #FFFFFF**: +91 8302074284
+- [81:904] **Poppins 400 12.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [I69:182;69:56] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [I69:182;69:80] **Mulish 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I69:182;69:82] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [I102:1163;69:56] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [I102:1163;69:80] **Mulish 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I102:1163;69:82] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [I72:487;69:296] **Mulish 700 32.0px #E4638C**: Rasmalai Hairdrip
+- [I72:487;69:308] **Mulish 400 12.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I72:487;69:309] **Avenir Next 500 16.0px #D0D0D0**: Rs. 9,500.00
+- [I102:1164;69:296] **Mulish 700 32.0px #E4638C**: Rasmalai Hairdrip
+- [I102:1164;69:308] **Mulish 400 12.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I102:1164;69:309] **Avenir Next 500 16.0px #D0D0D0**: Rs. 9,500.00
+- [I72:525;72:319] **Mulish 700 32.0px #E4638C**: Tasrati Bracelet
+- [I72:525;72:331] **Mulish 400 12.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I72:525;72:332] **Avenir Next 500 16.0px #D0D0D0**: Rs. 7,500.00
+- [I102:1165;72:319] **Mulish 700 32.0px #E4638C**: Tasrati Bracelet
+- [I102:1165;72:331] **Mulish 400 12.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I102:1165;72:332] **Avenir Next 500 16.0px #D0D0D0**: Rs. 7,500.00
+- [I102:1145;102:1093] **Mulish 700 32.0px #E4638C**: Lovelocked Ring
+- [I102:1145;102:1105] **Mulish 400 12.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I102:1145;102:1106] **Avenir Next 500 16.0px #D0D0D0**: Rs. 5,969.00
+- [I102:1166;102:1093] **Mulish 700 32.0px #E4638C**: Lovelocked Ring
+- [I102:1166;102:1105] **Mulish 400 12.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I102:1166;102:1106] **Avenir Next 500 16.0px #D0D0D0**: Rs. 5,969.00
+- [I102:1857;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I102:1873;102:1872] **Avenir Next 400 16.0px #FFFFFF**: Read More
+- [I102:1876;81:843] **Avenir Next 700 14.0px #FFFFFF**: WRITE YOUR REVIEW
+- [43:52] **Avenir Next 600 14.0px #FFFFFF**: Get upto 15% Off during this Independence Day Sales
+- [I195:1498;69:182;69:56] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [I195:1498;69:182;69:80] **Mulish 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I195:1498;69:182;69:82] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [I195:1498;102:1163;69:56] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [I195:1498;102:1163;69:80] **Mulish 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I195:1498;102:1163;69:82] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [I195:1498;72:487;69:296] **Mulish 700 32.0px #E4638C**: Rasmalai Hairdrip
+- [I195:1498;72:487;69:308] **Mulish 400 12.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I195:1498;72:487;69:309] **Avenir Next 500 16.0px #D0D0D0**: Rs. 9,500.00
+- [I195:1498;102:1164;69:296] **Mulish 700 32.0px #E4638C**: Rasmalai Hairdrip
+- [I195:1498;102:1164;69:308] **Mulish 400 12.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I195:1498;102:1164;69:309] **Avenir Next 500 16.0px #D0D0D0**: Rs. 9,500.00
+- [I195:1498;72:525;72:319] **Mulish 700 32.0px #E4638C**: Tasrati Bracelet
+- [I195:1498;72:525;72:331] **Mulish 400 12.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I195:1498;72:525;72:332] **Avenir Next 500 16.0px #D0D0D0**: Rs. 7,500.00
+- [I195:1498;102:1165;72:319] **Mulish 700 32.0px #E4638C**: Tasrati Bracelet
+- [I195:1498;102:1165;72:331] **Mulish 400 12.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I195:1498;102:1165;72:332] **Avenir Next 500 16.0px #D0D0D0**: Rs. 7,500.00
+- [I195:1498;102:1145;102:1093] **Mulish 700 32.0px #E4638C**: Lovelocked Ring
+- [I195:1498;102:1145;102:1105] **Mulish 400 12.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I195:1498;102:1145;102:1106] **Avenir Next 500 16.0px #D0D0D0**: Rs. 5,969.00
+- [I195:1498;102:1166;102:1093] **Mulish 700 32.0px #E4638C**: Lovelocked Ring
+- [I195:1498;102:1166;102:1105] **Mulish 400 12.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I195:1498;102:1166;102:1106] **Avenir Next 500 16.0px #D0D0D0**: Rs. 5,969.00
+- [195:1117] **Italiana 400 65.0px #E4638C**: Wear your Subversion
+- [195:1119] **Avenir Next 400 14.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [262:1389] **Avenir Next 400 16.0px #FFFFFF**: Why We Exist 
+- [282:2098] **Avenir Next 400 16.0px #FFFFFF**: NEW ARRIVALS
+- [262:1390] **Italiana 400 65.0px #FFFFFF**: Built from mythology. Designed for now.
+- [I253:2288;250:1962] **Avenir Next 500 14.0px #D0D0D0**: Rs. 15,420.00
+- [I253:2288;250:1822] **Mulish 700 24.0px #E4638C**: Chameli Sunglasses
+- [I253:2288;250:1834] **Mulish 400 12.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [I253:2318;253:2151] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [I253:2318;253:2156] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [I253:2318;253:2168] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [I282:1624;282:1452] **Avenir Next 500 14.0px #D0D0D0**: Rs. 23,000.00
+- [I282:1624;282:1457] **Mulish 700 24.0px #E4638C**: Imarti Bangle
+- [I282:1624;282:1469] **Mulish 400 12.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [282:2101] **Avenir Next 400 14.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [282:2105] **Avenir Next 400 14.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [282:2109] **Avenir Next 400 14.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I289:5300;289:4348] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [I289:5300;289:4349] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I289:5300;289:4351;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I289:5300;289:4353] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [I289:5300;289:4354] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I289:5300;289:4356;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I289:5300;289:4358] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [I289:5300;289:4359] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I289:5300;289:4361;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I289:5300;289:4363] **Avenir Next 400 14.0px #FFFFFF**: A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived
+- [I289:5300;289:4364] **Avenir Next 500 25.0px #E4638C**: Naraka
+- [I289:5300;289:4366;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I289:5300;289:4368] **Avenir Next 400 14.0px #FFFFFF**: Harmony earrings go beyond regular jewelry pieces. 
+- [I289:5300;289:4369] **Avenir Next 500 25.0px #E4638C**: Harmony
+- [I289:5300;289:4371;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I289:5300;289:4373] **Avenir Next 400 14.0px #FFFFFF**: Let’s savour the most viscous elixir of them all -
+L O V E
+- [I289:5300;289:4374] **Avenir Next 500 25.0px #E4638C**: Poison
+- [I289:5300;289:4376;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I289:5300;289:4385] **Avenir Next 400 16.0px #FFFFFF**: Pick Your Alter Ego
+- [I289:5300;289:4386] **Avenir Next 400 24.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re
+- [I304:5783;289:5712] **Italiana 400 65.0px #FFFFFF**: What makes it different?
+- [I304:5783;289:5713] **Avenir Next 400 18.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [I304:5783;289:5714] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [304:5801] **Italiana 400 65.0px #FFFFFF**: Jewellery, lived in and made your own.
+- [304:5802] **Avenir Next 400 16.0px #FFFFFF**: AS WORN
+- [I312:5849;304:5812] **Avenir Next 400 8.0px #FFFFFF**: Didn’t think I was a jewellery person until this. Now it’s the first thing I reach for before stepping out...
+- [I312:5849;304:5813] **Avenir Next 700 16.0px #E4638C**: Aanya S
+- [I312:5947;312:5863] **Avenir Next 400 8.0px #FFFFFF**: Wore this once and suddenly every outfit started making more sense. It just hits different...
+- [I312:5947;312:5864] **Avenir Next 700 16.0px #E4638C**: Ritvik Kumar
+- [I312:5951;312:5877] **Avenir Next 400 8.0px #FFFFFF**: Love how it feels rooted but still so unexpected. It’s not traditional, but it still feels like home...
+- [I312:5951;312:5878] **Avenir Next 700 16.0px #E4638C**: Meher Dhall
+- [I312:5955;312:5938] **Avenir Next 400 8.0px #FFFFFF**: People keep asking where it’s from—and honestly, I like gatekeeping it a little...
+- [I312:5955;312:5939] **Avenir Next 700 16.0px #E4638C**: Ishaan R
+- [312:5961] **Avenir Next 400 14.0px #FFFFFF**: From everyday moments to standout fits—this is how the pieces come alive.
+ Tag @bhavyaramesh and show us how you wear it
+- [I312:5963;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [312:5973] **Italiana 400 65.0px #FFFFFF**: Subscribe to Newsletter
+- [312:5974] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [312:5975] **Avenir Next 600 16.0px #E4638C**: Services
+- [312:5976] **Avenir Next 400 14.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [312:5977] **Avenir Next 400 14.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [312:5978] **Avenir Next 400 14.0px #FFFFFF**: Jewellery
+- [312:5980] **Avenir Next 400 14.0px #FFFFFF**: Blogs
+- [312:5981] **Avenir Next 400 14.0px #FFFFFF**: The Archive
+
+- [312:5983] **Avenir Next 400 14.0px #FFFFFF**: Client Diaries
+- [312:5984] **Avenir Next 400 14.0px #FFFFFF**: Style Guide
+- [312:5985] **Avenir Next 400 14.0px #FFFFFF**: Our Crafts
+- [312:5986] **Avenir Next 400 14.0px #FFFFFF**: EMAIL
+- [312:5991] **Avenir Next 600 16.0px #FFFFFF**: SUBMIT
+- [312:5993] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [312:5995] **Poppins 400 12.0px #FFFFFF**: +91 8302074284
+- [312:5996] **Poppins 400 12.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [I324:6427;157:5624] **Avenir Next 700 11.0px #FFFFFF**: Discover Our Jewellery
+- [I199:1317;199:1302] **Avenir Next 400 12.0px #FFFFFF**: The Archive
+- [I199:1317;199:1306] **Avenir Next 400 12.0px #FFFFFF**: GilGa
+- [I199:1317;199:1307] **Avenir Next 400 12.0px #FFFFFF**: Naraka
+- [I199:1317;199:1308] **Avenir Next 400 12.0px #FFFFFF**: Ancient Aliens
+- [I199:1317;199:1309] **Avenir Next 400 12.0px #FFFFFF**: Jalebi
+- [I199:1317;199:1310] **Avenir Next 400 12.0px #FFFFFF**: Glarekillers
+- [I199:1317;199:1311] **Avenir Next 400 12.0px #FFFFFF**: Darlings
+- [I199:1317;199:1312] **Avenir Next 400 12.0px #FFFFFF**: Harmony
+- [I199:1317;199:1313] **Avenir Next 400 12.0px #FFFFFF**: POISON
+- [I199:1317;199:1314] **Avenir Next 400 12.0px #FFFFFF**: Bhavya x Rosh - Nail Rings
+- [21:9] **Avenir Next 400 12.0px #FFFFFF**: The BR Community
+- [196:1668] **Avenir Next 400 12.0px #FFFFFF**: Our Atelier
+- [196:1669] **Avenir Next 400 12.0px #FFFFFF**: BR Journal
+- [I241:1805;241:1729] **Avenir Next 400 12.0px #FFFFFF**: Jewellery
+- [361:1736] **Italiana 400 65.0px #E4638C**: Wear your Subversion
+- [361:1737] **Avenir Next 400 14.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [361:1755] **Avenir Next 400 16.0px #FFFFFF**: Why We Exist 
+- [361:1756] **Avenir Next 400 16.0px #FFFFFF**: NEW ARRIVALS
+- [361:1757] **Italiana 400 65.0px #FFFFFF**: Built from mythology. Designed for now.
+- [I361:1766;250:1962] **Avenir Next 500 14.0px #D0D0D0**: Rs. 15,420.00
+- [I361:1766;250:1822] **Mulish 700 24.0px #E4638C**: Chameli Sunglasses
+- [I361:1766;250:1834] **Mulish 400 12.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [I361:1767;253:2151] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [I361:1767;253:2156] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [I361:1767;253:2168] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [I361:1768;282:1452] **Avenir Next 500 14.0px #D0D0D0**: Rs. 23,000.00
+- [I361:1768;282:1457] **Mulish 700 24.0px #E4638C**: Imarti Bangle
+- [I361:1768;282:1469] **Mulish 400 12.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [361:1772] **Avenir Next 400 14.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [361:1777] **Avenir Next 400 14.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [361:1782] **Avenir Next 400 14.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I361:1784;289:4348] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [I361:1784;289:4349] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I361:1784;289:4351;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I361:1784;289:4353] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [I361:1784;289:4354] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I361:1784;289:4356;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I361:1784;289:4358] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [I361:1784;289:4359] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I361:1784;289:4361;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I361:1784;289:4363] **Avenir Next 400 14.0px #FFFFFF**: A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived
+- [I361:1784;289:4364] **Avenir Next 500 25.0px #E4638C**: Naraka
+- [I361:1784;289:4366;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I361:1784;289:4368] **Avenir Next 400 14.0px #FFFFFF**: Harmony earrings go beyond regular jewelry pieces. 
+- [I361:1784;289:4369] **Avenir Next 500 25.0px #E4638C**: Harmony
+- [I361:1784;289:4371;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I361:1784;289:4373] **Avenir Next 400 14.0px #FFFFFF**: Let’s savour the most viscous elixir of them all -
+L O V E
+- [I361:1784;289:4374] **Avenir Next 500 25.0px #E4638C**: Poison
+- [I361:1784;289:4376;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I361:1784;289:4385] **Avenir Next 400 16.0px #FFFFFF**: Pick Your Alter Ego
+- [I361:1784;289:4386] **Avenir Next 400 24.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re
+- [I361:1787;289:5712] **Italiana 400 65.0px #FFFFFF**: What makes it different?
+- [I361:1787;289:5713] **Avenir Next 400 18.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [I361:1787;289:5714] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [361:1788] **Italiana 400 65.0px #FFFFFF**: Jewellery, lived in and made your own.
+- [361:1789] **Avenir Next 400 16.0px #FFFFFF**: AS WORN
+- [I361:1790;304:5812] **Avenir Next 400 8.0px #FFFFFF**: Didn’t think I was a jewellery person until this. Now it’s the first thing I reach for before stepping out...
+- [I361:1790;304:5813] **Avenir Next 700 16.0px #E4638C**: Aanya S
+- [I361:1791;312:5863] **Avenir Next 400 8.0px #FFFFFF**: Wore this once and suddenly every outfit started making more sense. It just hits different...
+- [I361:1791;312:5864] **Avenir Next 700 16.0px #E4638C**: Ritvik Kumar
+- [I361:1792;312:5877] **Avenir Next 400 8.0px #FFFFFF**: Love how it feels rooted but still so unexpected. It’s not traditional, but it still feels like home...
+- [I361:1792;312:5878] **Avenir Next 700 16.0px #E4638C**: Meher Dhall
+- [I361:1793;312:5938] **Avenir Next 400 8.0px #FFFFFF**: People keep asking where it’s from—and honestly, I like gatekeeping it a little...
+- [I361:1793;312:5939] **Avenir Next 700 16.0px #E4638C**: Ishaan R
+- [361:1794] **Avenir Next 400 14.0px #FFFFFF**: From everyday moments to standout fits—this is how the pieces come alive.
+ Tag @bhavyaramesh and show us how you wear it
+- [I361:1795;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:1803] **Italiana 400 65.0px #FFFFFF**: Subscribe to Newsletter
+- [361:1804] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [361:1805] **Avenir Next 600 16.0px #E4638C**: Services
+- [361:1806] **Avenir Next 400 14.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [361:1807] **Avenir Next 400 14.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [361:1808] **Avenir Next 400 14.0px #FFFFFF**: Jewellery
+- [361:1809] **Avenir Next 400 14.0px #FFFFFF**: Blogs
+- [361:1810] **Avenir Next 400 14.0px #FFFFFF**: The Archive
+
+- [361:1811] **Avenir Next 400 14.0px #FFFFFF**: Client Diaries
+- [361:1812] **Avenir Next 400 14.0px #FFFFFF**: Style Guide
+- [361:1813] **Avenir Next 400 14.0px #FFFFFF**: Our Crafts
+- [361:1814] **Avenir Next 400 14.0px #FFFFFF**: EMAIL
+- [361:1819] **Avenir Next 600 16.0px #FFFFFF**: SUBMIT
+- [361:1821] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [361:1823] **Poppins 400 12.0px #FFFFFF**: +91 8302074284
+- [361:1824] **Poppins 400 12.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [I361:1830;157:5624] **Avenir Next 700 11.0px #FFFFFF**: Discover Our Jewellery
+- [I361:1844;199:1302] **Avenir Next 400 12.0px #FFFFFF**: The Archive
+- [I361:1844;199:1306] **Avenir Next 400 12.0px #FFFFFF**: GilGa
+- [I361:1844;199:1307] **Avenir Next 400 12.0px #FFFFFF**: Naraka
+- [I361:1844;199:1308] **Avenir Next 400 12.0px #FFFFFF**: Ancient Aliens
+- [I361:1844;199:1309] **Avenir Next 400 12.0px #FFFFFF**: Jalebi
+- [I361:1844;199:1310] **Avenir Next 400 12.0px #FFFFFF**: Glarekillers
+- [I361:1844;199:1311] **Avenir Next 400 12.0px #FFFFFF**: Darlings
+- [I361:1844;199:1312] **Avenir Next 400 12.0px #FFFFFF**: Harmony
+- [I361:1844;199:1313] **Avenir Next 400 12.0px #FFFFFF**: POISON
+- [I361:1844;199:1314] **Avenir Next 400 12.0px #FFFFFF**: Bhavya x Rosh - Nail Rings
+- [361:1845] **Avenir Next 400 12.0px #FFFFFF**: The BR Community
+- [361:1846] **Avenir Next 400 12.0px #FFFFFF**: Our Atelier
+- [361:1847] **Avenir Next 400 12.0px #FFFFFF**: BR Journal
+- [I361:1848;241:1729] **Avenir Next 400 12.0px #FFFFFF**: Jewellery
+- [I195:1234;157:5615] **Avenir Next 700 11.0px #FFFFFF**: Discover Our Jewellery
+- [I321:6126;199:1302] **Avenir Next 400 12.0px #FFFFFF**: The Archive
+- [I321:6126;199:1306] **Avenir Next 400 12.0px #FFFFFF**: GilGa
+- [I321:6126;199:1307] **Avenir Next 400 12.0px #FFFFFF**: Naraka
+- [I321:6126;199:1308] **Avenir Next 400 12.0px #FFFFFF**: Ancient Aliens
+- [I321:6126;199:1309] **Avenir Next 400 12.0px #FFFFFF**: Jalebi
+- [I321:6126;199:1310] **Avenir Next 400 12.0px #FFFFFF**: Glarekillers
+- [I321:6126;199:1311] **Avenir Next 400 12.0px #FFFFFF**: Darlings
+- [I321:6126;199:1312] **Avenir Next 400 12.0px #FFFFFF**: Harmony
+- [I321:6126;199:1313] **Avenir Next 400 12.0px #FFFFFF**: POISON
+- [I321:6126;199:1314] **Avenir Next 400 12.0px #FFFFFF**: Bhavya x Rosh - Nail Rings
+- [321:6127] **Avenir Next 400 12.0px #FFFFFF**: The BR Community
+- [321:6128] **Avenir Next 400 12.0px #FFFFFF**: Our Atelier
+- [321:6129] **Avenir Next 400 12.0px #FFFFFF**: BR Journal
+- [I321:6130;241:1729] **Avenir Next 400 12.0px #FFFFFF**: Jewellery
+- [I262:1398;72:645] **Avenir Next 400 14.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [I262:1398;72:654] **Avenir Next 400 14.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [I262:1398;72:657] **Avenir Next 400 14.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I250:2110;250:1962] **Avenir Next 500 14.0px #D0D0D0**: Rs. 15,420.00
+- [I250:2110;250:1822] **Mulish 700 24.0px #E4638C**: Chameli Sunglasses
+- [I250:2110;250:1834] **Mulish 400 12.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [102:1349] **Italiana 400 65.0px #FFFFFF**: Love from the community
+- [102:1350] **Italiana 400 65.0px #FFFFFF**: Subscribe to Newsletter
+- [102:1354] **Avenir Next 400 16.0px #FFFFFF**: 01 / Our Expression 
+- [102:1356] **Avenir Next 400 16.0px #FFFFFF**: 05 / CUSTOMER REVIEW
+- [102:1357] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [102:1358] **Avenir Next 600 16.0px #E4638C**: Services
+- [102:1359] **Avenir Next 400 16.0px #FFFFFF**: 02 / What We Make
+- [102:1360] **Avenir Next 400 14.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [102:1361] **Avenir Next 400 14.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re
+- [102:1362] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [102:1385] **Avenir Next 600 14.0px #FFFFFF**: Get upto 15% Off during this Independence Day Sales
+- [I102:1386;72:544] **Italiana 400 65.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [102:1389] **Avenir Next 400 16.0px #FFFFFF**: 03 / Why We Exist 
+- [102:1390] **Avenir Next 400 16.0px #FFFFFF**: 04 / Pick Your Alter Ego
+- [102:1391] **Italiana 400 65.0px #FFFFFF**: Built from mythology. Designed for now.
+- [I102:1402;72:645] **Avenir Next 400 14.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [I102:1402;72:654] **Avenir Next 400 14.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [I102:1402;72:657] **Avenir Next 400 14.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I102:1404;72:686] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [I102:1404;72:685] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I102:1404;72:705;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I102:1404;72:710] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [I102:1404;72:711] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I102:1404;72:713;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [I102:1404;72:731] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [I102:1404;72:732] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I102:1404;72:734;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [102:1407] **Avenir Next 400 14.0px #FFFFFF**: I’ve never owned jewellery that feels this me. It’s not just an accessory, it’s a whole personality.
+- [102:1408] **Avenir Next 400 14.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [102:1409] **Avenir Next 400 14.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [102:1410] **Avenir Next 400 14.0px #FFFFFF**: Search
+- [102:1412] **Avenir Next 400 14.0px #FFFFFF**: Search
+- [102:1413] **Avenir Next 400 14.0px #FFFFFF**: Stocklist
+- [102:1414] **Avenir Next 400 14.0px #FFFFFF**: Jewellery Care And Material
+
+- [102:1415] **Avenir Next 400 14.0px #FFFFFF**: Blogs
+- [102:1416] **Avenir Next 400 14.0px #FFFFFF**: Shipping Policy
+- [102:1417] **Avenir Next 400 14.0px #FFFFFF**: Returns & Exchange Policy
+- [102:1418] **Avenir Next 400 14.0px #FFFFFF**: Contact Us
+- [102:1419] **Avenir Next 400 14.0px #FFFFFF**: EMAIL
+- [102:1420] **Avenir Next 500 25.0px #E4638C**: Somya Gupta
+- [102:1436] **Avenir Next 400 10.0px #FFFFFF**: Love how it feels rooted but still so different from anything I’ve seen. It’s tradition, but make it bold.
+- [102:1437] **Avenir Next 500 16.0px #E4638C**: Sarvi Mehta
+- [102:1453] **Avenir Next 400 10.0px #FFFFFF**: Lowkey feels like I’m wearing something from another planet. Obsessed.
+- [102:1454] **Avenir Next 500 16.0px #E4638C**: Charu Bhatia
+- [I102:1468;81:861] **Avenir Next 700 14.0px #FFFFFF**: WRITE YOUR REVIEW
+- [I102:1469;81:885] **Avenir Next 400 16.0px #FFFFFF**: Read More
+- [102:1474] **Avenir Next 600 16.0px #FFFFFF**: SUBMIT
+- [102:1476] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [102:1478] **Poppins 400 12.0px #FFFFFF**: +91 8302074284
+- [102:1479] **Poppins 400 12.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [I102:1485;69:182;69:56] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [I102:1485;69:182;69:80] **Mulish 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I102:1485;69:182;69:82] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [I102:1485;102:1163;69:56] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [I102:1485;102:1163;69:80] **Mulish 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I102:1485;102:1163;69:82] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [I102:1485;72:487;69:296] **Mulish 700 32.0px #E4638C**: Rasmalai Hairdrip
+- [I102:1485;72:487;69:308] **Mulish 400 12.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I102:1485;72:487;69:309] **Avenir Next 500 16.0px #D0D0D0**: Rs. 9,500.00
+- [I102:1485;102:1164;69:296] **Mulish 700 32.0px #E4638C**: Rasmalai Hairdrip
+- [I102:1485;102:1164;69:308] **Mulish 400 12.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I102:1485;102:1164;69:309] **Avenir Next 500 16.0px #D0D0D0**: Rs. 9,500.00
+- [I102:1485;72:525;72:319] **Mulish 700 32.0px #E4638C**: Tasrati Bracelet
+- [I102:1485;72:525;72:331] **Mulish 400 12.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I102:1485;72:525;72:332] **Avenir Next 500 16.0px #D0D0D0**: Rs. 7,500.00
+- [I102:1485;102:1165;72:319] **Mulish 700 32.0px #E4638C**: Tasrati Bracelet
+- [I102:1485;102:1165;72:331] **Mulish 400 12.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I102:1485;102:1165;72:332] **Avenir Next 500 16.0px #D0D0D0**: Rs. 7,500.00
+- [I102:1485;102:1145;102:1093] **Mulish 700 32.0px #E4638C**: Lovelocked Ring
+- [I102:1485;102:1145;102:1105] **Mulish 400 12.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I102:1485;102:1145;102:1106] **Avenir Next 500 16.0px #D0D0D0**: Rs. 5,969.00
+- [I102:1485;102:1166;102:1093] **Mulish 700 32.0px #E4638C**: Lovelocked Ring
+- [I102:1485;102:1166;102:1105] **Mulish 400 12.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I102:1485;102:1166;102:1106] **Avenir Next 500 16.0px #D0D0D0**: Rs. 5,969.00
+- [I102:1352;72:576] **Avenir Next 700 11.0px #FFFFFF**: Discover Our Jewellery
+- [102:1353] **Italiana 400 65.0px #E4638C**: Wear your Subversion
+- [102:1355] **Mulish 400 14.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [157:5659] **Avenir Next 400 10.0px #FFFFFF**: Copyright © 2026, Bhavya Ramesh.
+- [102:1713] **Avenir Next 400 16.0px #FFFFFF**: About
+- [102:1758] **Avenir Next 400 16.0px #FFFFFF**: Shop
+- [102:1759] **Avenir Next 400 16.0px #FFFFFF**: All Collections
+- [102:1714] **Avenir Next 400 16.0px #FFFFFF**: Terms & Conditions
+- [102:1715] **Avenir Next 400 16.0px #FFFFFF**: Privacy Policy
+- [102:1716] **Avenir Next 400 16.0px #FFFFFF**: Retail Store
+- [102:1717] **Avenir Next 400 16.0px #FFFFFF**: Wishlist
+- [102:1731] **Avenir Next 400 14.0px #FFFFFF**: Jewellery Care And Material
+- [102:1760] **Avenir Next 400 14.0px #FFFFFF**: Shop All
+- [102:1776] **Avenir Next 400 14.0px #FFFFFF**: Gilga
+- [102:1770] **Avenir Next 400 14.0px #FFFFFF**: Ear Clips
+- [102:1761] **Avenir Next 400 14.0px #FFFFFF**: Sunglasses
+- [102:1777] **Avenir Next 400 14.0px #FFFFFF**: Naraka
+- [102:1771] **Avenir Next 400 14.0px #FFFFFF**: Chains
+- [102:1762] **Avenir Next 400 14.0px #FFFFFF**: Nail Rings
+- [102:1778] **Avenir Next 400 14.0px #FFFFFF**: Ancient Aliens
+- [102:1772] **Avenir Next 400 14.0px #FFFFFF**: Hair Accessories
+- [102:1763] **Avenir Next 400 14.0px #FFFFFF**: Ear Rings
+- [102:1779] **Avenir Next 400 14.0px #FFFFFF**: Jalebi
+- [102:1773] **Avenir Next 400 14.0px #FFFFFF**: Webbed Fingers
+- [102:1764] **Avenir Next 400 14.0px #FFFFFF**: Rings
+- [102:1780] **Avenir Next 400 14.0px #FFFFFF**: Glarekillers
+- [102:1774] **Avenir Next 400 14.0px #FFFFFF**: Anklets
+- [102:1765] **Avenir Next 400 14.0px #FFFFFF**: Wrist Wear
+- [102:1781] **Avenir Next 400 14.0px #FFFFFF**: Darlings
+- [102:1775] **Avenir Next 400 14.0px #FFFFFF**: Nose Pins
+- [102:1766] **Avenir Next 400 14.0px #FFFFFF**: Neck Pieces
+- [102:1782] **Avenir Next 400 14.0px #FFFFFF**: HARMONY
+- [102:1767] **Avenir Next 400 14.0px #FFFFFF**: Palm Cuffs
+- [102:1783] **Avenir Next 400 14.0px #FFFFFF**: POISON
+- [102:1784] **Avenir Next 400 14.0px #FFFFFF**: Bhavya x Rosh - Nail Rings
+- [102:1732] **Avenir Next 400 14.0px #FFFFFF**: Shipping Policy
+- [102:1733] **Avenir Next 400 14.0px #FFFFFF**: Returns & Exchange Policy
+- [102:1734] **Avenir Next 400 14.0px #FFFFFF**: Contact Us
+- [102:1735] **Avenir Next 400 14.0px #FFFFFF**: Stocklist
+- [102:1736] **Avenir Next 400 14.0px #FFFFFF**: Blogs
+- [102:1712] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [102:1710] **Avenir Next 400 14.0px #FFFFFF**: 02 / OUR PRODUCTS
+- [102:1711] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [65:50] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [69:14] **Avenir Next 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [65:52] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [1:67] **Italiana 400 32.0px #1E1E1E**: Heading H1
+- [11:5] **Mulish 700 32.0px #1E1E1E**: Heading H1
+- [11:8] **Mulish 500 32.0px #1E1E1E**: Heading H1
+- [50:81] **Italiana 400 65.0px #1E1E1E**: Heading H0
+- [1:68] **Avenir Next 400 25.0px #1E1E1E**: Heading H2
+- [1:69] **Avenir Next 400 16.0px #1E1E1E**: Heading H3
+- [157:5652] **Avenir Next 400 16.0px #E4638C**: Art | Luxury | Expression
+- [157:5654] **Avenir Next 400 16.0px #E4638C**: Clarity | Accessibility | Finctional
+- [157:5656] **Avenir Next 400 16.0px #E4638C**: Confidence | Modernity | Action
+- [1:71] **Mulish 400 14.0px #1E1E1E**: Body Text H4
+- [157:5657] **Mulish 400 9.0px #1E1E1E**: Only for product category
+- [157:5655] **Avenir Next 400 14.0px #1E1E1E**: Body Text H5
+- [157:5653] **Avenir Next 400 32.0px #1E1E1E**: Product heading H1
+- [69:17] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [69:29] **Avenir Next 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [69:30] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [69:124] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [69:136] **Avenir Next 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [69:137] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [69:56] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [69:80] **Mulish 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [69:82] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [69:163] **Mulish 700 32.0px #E4638C**: Dinero Sunglasses
+- [69:175] **Mulish 400 12.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [69:176] **Avenir Next 500 16.0px #D0D0D0**: Rs. 14,420.00
+- [250:1962] **Avenir Next 500 14.0px #D0D0D0**: Rs. 15,420.00
+- [250:1822] **Mulish 700 24.0px #E4638C**: Chameli Sunglasses
+- [250:1834] **Mulish 400 12.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [250:1964] **Avenir Next 500 14.0px #D0D0D0**: Rs. 15,420.00
+- [250:1938] **Mulish 700 24.0px #E4638C**: Chameli Sunglasses
+- [250:1950] **Mulish 400 12.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [250:1960] **Avenir Next 500 14.0px #D0D0D0**: Rs. 15,420.00
+- [250:1845] **Mulish 700 24.0px #E4638C**: Chameli Sunglasses
+- [250:1857] **Mulish 400 12.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [250:1898] **Mulish 700 24.0px #E4638C**: Chameli Sunglasses
+- [250:1910] **Mulish 400 12.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [250:1911] **Avenir Next 500 14.0px #D0D0D0**: Rs. 15,420.00
+- [282:1452] **Avenir Next 500 14.0px #D0D0D0**: Rs. 23,000.00
+- [282:1457] **Mulish 700 24.0px #E4638C**: Imarti Bangle
+- [282:1469] **Mulish 400 12.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [282:1483] **Avenir Next 500 14.0px #D0D0D0**: Rs. 23,000.00
+- [282:1487] **Mulish 700 24.0px #E4638C**: Imarti Bangle
+- [282:1499] **Mulish 400 12.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [282:1518] **Avenir Next 500 14.0px #D0D0D0**: Rs. 23,000.00
+- [282:1524] **Mulish 700 24.0px #E4638C**: Imarti Bangle
+- [282:1536] **Mulish 400 12.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [282:1550] **Mulish 700 24.0px #E4638C**: Imarti Bangle
+- [282:1562] **Mulish 400 12.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [282:1563] **Avenir Next 500 14.0px #D0D0D0**: Rs. 23,000.00
+- [I282:1593;282:1452] **Avenir Next 500 14.0px #D0D0D0**: Rs. 23,000.00
+- [I282:1593;282:1457] **Mulish 700 24.0px #E4638C**: Imarti Bangle
+- [I282:1593;282:1469] **Mulish 400 12.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [253:2151] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [253:2156] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [253:2168] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [253:2182] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [253:2186] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [253:2198] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [253:2217] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [253:2223] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [253:2235] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [253:2249] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [253:2261] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [253:2262] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [361:3440] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [361:3444] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [361:3456] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [361:3470] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [361:3474] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [361:3486] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [361:3505] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [361:3511] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [361:3523] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [361:3537] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [361:3549] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [361:3550] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [I267:1425;253:2182] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [I267:1425;253:2186] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [I267:1425;253:2198] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [69:296] **Mulish 700 32.0px #E4638C**: Rasmalai Hairdrip
+- [69:308] **Mulish 400 12.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [69:309] **Avenir Next 500 16.0px #D0D0D0**: Rs. 9,500.00
+- [72:381] **Mulish 700 32.0px #E4638C**: Rasmalai Hairdrip
+- [72:393] **Mulish 400 12.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [72:394] **Avenir Next 500 16.0px #D0D0D0**: Rs. 9,500.00
+- [72:319] **Mulish 700 32.0px #E4638C**: Tasrati Bracelet
+- [72:331] **Mulish 400 12.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [72:332] **Avenir Next 500 16.0px #D0D0D0**: Rs. 7,500.00
+- [72:425] **Mulish 700 32.0px #E4638C**: Tasrati Bracelet
+- [72:437] **Mulish 400 12.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [72:438] **Avenir Next 500 16.0px #D0D0D0**: Rs. 7,500.00
+- [102:1093] **Mulish 700 32.0px #E4638C**: Lovelocked Ring
+- [102:1105] **Mulish 400 12.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [102:1106] **Avenir Next 500 16.0px #D0D0D0**: Rs. 5,969.00
+- [102:1114] **Mulish 700 32.0px #E4638C**: Lovelocked Ring
+- [102:1126] **Mulish 400 12.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [102:1127] **Avenir Next 500 16.0px #D0D0D0**: Rs. 5,969.00
+- [72:544] **Italiana 400 65.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [72:552] **Italiana 400 65.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [72:576] **Avenir Next 700 11.0px #FFFFFF**: Discover Our Jewellery
+- [157:5555] **Avenir Next 700 11.0px #FFFFFF**: Discover Our Jewellery
+- [371:8337] **Avenir Next 700 9.0px #FFFFFF**: Discover Our Jewellery
+- [371:8346] **Avenir Next 700 9.0px #FFFFFF**: Discover Our Jewellery
+- [157:5615] **Avenir Next 700 11.0px #FFFFFF**: Discover Our Jewellery
+- [157:5624] **Avenir Next 700 11.0px #FFFFFF**: Discover Our Jewellery
+- [81:843] **Avenir Next 700 14.0px #FFFFFF**: WRITE YOUR REVIEW
+- [81:852] **Avenir Next 700 14.0px #FFFFFF**: WRITE YOUR REVIEW
+- [125:3384] **Avenir Next 700 14.0px #FFFFFF**: WRITE YOUR REVIEW
+- [125:3393] **Avenir Next 700 14.0px #FFFFFF**: WRITE YOUR REVIEW
+- [72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [72:701] **Avenir Next 400 16.0px #E4638C**: View More
+- [81:881] **Avenir Next 400 16.0px #FFFFFF**: Read More
+- [102:1872] **Avenir Next 400 16.0px #FFFFFF**: Read More
+- [81:883] **Avenir Next 400 16.0px #E4638C**: Read More
+- [102:1708] **Italiana 400 40.0px #E4638C**: Wear your Subversion
+- [120:1942] **Avenir Next 400 10.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [120:1943] **Avenir Next 400 14.0px #FFFFFF**: 01 / Our Expression 
+- [120:1948] **Avenir Next 400 14.0px #FFFFFF**: 02 / What We Make
+- [120:1949] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [I120:2959;120:2691] **Mulish 700 14.0px #E4638C**: Dinero Sunglasses
+- [I120:2959;120:2703] **Mulish 400 7.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I120:2959;120:2704] **Avenir Next 500 10.0px #D0D0D0**: Rs. 14,420.00
+- [I120:3039;120:2691] **Mulish 700 14.0px #E4638C**: Dinero Sunglasses
+- [I120:3039;120:2703] **Mulish 400 7.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I120:3039;120:2704] **Avenir Next 500 10.0px #D0D0D0**: Rs. 14,420.00
+- [I120:2979;120:2765] **Mulish 700 14.0px #E4638C**: Rasmalai Hairdrip
+- [I120:2979;120:2777] **Mulish 400 7.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I120:2979;120:2778] **Avenir Next 500 10.0px #D0D0D0**: Rs. 9,500.00
+- [I120:3040;120:2765] **Mulish 700 14.0px #E4638C**: Rasmalai Hairdrip
+- [I120:3040;120:2777] **Mulish 400 7.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I120:3040;120:2778] **Avenir Next 500 10.0px #D0D0D0**: Rs. 9,500.00
+- [I120:2999;120:2809] **Mulish 700 14.0px #E4638C**: Tasrati Bracelet
+- [I120:2999;120:2821] **Mulish 400 7.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I120:2999;120:2822] **Avenir Next 500 10.0px #D0D0D0**: Rs. 7,500.00
+- [I120:3041;120:2809] **Mulish 700 14.0px #E4638C**: Tasrati Bracelet
+- [I120:3041;120:2821] **Mulish 400 7.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I120:3041;120:2822] **Avenir Next 500 10.0px #D0D0D0**: Rs. 7,500.00
+- [I120:3019;120:2853] **Mulish 700 14.0px #E4638C**: Lovelocked Ring
+- [I120:3019;120:2865] **Mulish 400 7.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I120:3019;120:2866] **Avenir Next 500 10.0px #D0D0D0**: Rs. 5,969.00
+- [I120:3042;120:2853] **Mulish 700 14.0px #E4638C**: Lovelocked Ring
+- [I120:3042;120:2865] **Mulish 400 7.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I120:3042;120:2866] **Avenir Next 500 10.0px #D0D0D0**: Rs. 5,969.00
+- [I120:3156;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [117:1906] **Avenir Next 600 14.0px #FFFFFF**: Get upto 15% Off during this Independence Day Sales
+- [I120:3167;120:3159] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [120:3195] **Italiana 400 40.0px #FFFFFF**: Built from mythology. Designed for now.
+- [120:3196] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [120:3199] **Avenir Next 400 10.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [120:3203] **Avenir Next 400 10.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [120:3207] **Avenir Next 400 10.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I123:3306;120:3253] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [123:3313] **Avenir Next 400 14.0px #FFFFFF**: 04 / Pick Your Alter Ego
+- [125:3379] **Avenir Next 400 14.0px #FFFFFF**: 05 / CUSTOMER REVIEW
+- [123:3314] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [125:3560] **Avenir Next 400 10.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [123:3336] **Avenir Next 400 10.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [123:3337] **Avenir Next 500 20.0px #E4638C**: Jalebi
+- [I123:3339;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [123:3341] **Avenir Next 400 10.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [123:3342] **Avenir Next 500 20.0px #E4638C**: Sunglasses
+- [I125:3371;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [123:3346] **Avenir Next 400 10.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [123:3347] **Avenir Next 500 20.0px #E4638C**: Ancient Aliens
+- [I125:3374;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [I123:3366;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [125:3377] **Italiana 400 40.0px #FFFFFF**: Love from the community
+- [125:3559] **Italiana 400 40.0px #FFFFFF**: Subscribe to Newsletter
+- [I125:3399;125:3384] **Avenir Next 700 10.0px #FFFFFF**: WRITE YOUR REVIEW
+- [125:3543] **Avenir Next 400 12.0px #FFFFFF**: EMAIL
+- [125:3548] **Avenir Next 600 12.0px #FFFFFF**: SUBMIT
+- [125:3550] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [125:3531] **Avenir Next 600 16.0px #E4638C**: Services
+- [125:3566] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [125:3567] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [125:3568] **Avenir Next 400 8.0px #FFFFFF**: Stocklist
+- [125:3569] **Avenir Next 400 8.0px #FFFFFF**: Jewellery Care And Material
+
+- [125:3570] **Avenir Next 400 8.0px #FFFFFF**: Blogs
+- [125:3571] **Avenir Next 400 8.0px #FFFFFF**: Shipping Policy
+- [125:3572] **Avenir Next 400 8.0px #FFFFFF**: Returns & Exchange Policy
+- [125:3573] **Avenir Next 400 8.0px #FFFFFF**: Contact Us
+- [125:3530] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [125:3533] **Avenir Next 400 10.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [125:3552] **Poppins 400 8.0px #FFFFFF**: +91 8302074284
+- [125:3553] **Poppins 400 8.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [125:3461] **Avenir Next 400 10.0px #FFFFFF**: Love how it feels rooted but still so different from anything I’ve seen. It’s tradition, but make it bold.
+- [125:3462] **Avenir Next 500 16.0px #E4638C**: Sarvi Mehta
+- [125:3478] **Avenir Next 400 10.0px #FFFFFF**: Lowkey feels like I’m wearing something from another planet. Obsessed.
+- [125:3479] **Avenir Next 500 16.0px #E4638C**: Charu Bhatia
+- [125:3497] **Avenir Next 400 10.0px #FFFFFF**: I’ve never owned jewellery that feels this me. It’s not just an accessory, it’s a whole personality.
+- [125:3498] **Avenir Next 500 16.0px #E4638C**: Somya Gupta
+- [I157:5562;72:576] **Avenir Next 700 8.0px #FFFFFF**: Discover Our Jewellery
+- [I371:8149;369:6726] **Italiana 400 42.0px #FFFFFF**: What makes it different?
+- [I371:8149;369:6727] **Avenir Next 400 14.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [I371:8149;369:6728] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [I361:4243;120:3253] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [I371:7362;361:3801] **Avenir Next 500 12.0px #D0D0D0**: Rs. 15,420.00
+- [I371:7362;361:3806] **Mulish 700 20.0px #E4638C**: Chameli Sunglasses
+- [I371:7362;361:3818] **Mulish 400 10.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [I371:7363;361:4086] **Avenir Next 500 12.0px #D0D0D0**: Rs. 8,900.00
+- [I371:7363;361:4091] **Mulish 700 20.0px #E4638C**: Agni Nail Ring
+- [I371:7363;361:4103] **Mulish 400 10.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [I371:7364;361:3954] **Avenir Next 500 12.0px #D0D0D0**: Rs. 23,000.00
+- [I371:7364;361:3959] **Mulish 700 20.0px #E4638C**: Imarti Bangle
+- [I371:7364;361:3971] **Mulish 400 10.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [361:2684] **Italiana 400 40.0px #E4638C**: Wear your Subversion
+- [361:2685] **Avenir Next 400 10.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [361:2703] **Avenir Next 600 14.0px #FFFFFF**: Get upto 15% Off during this Independence Day Sales
+- [361:3249] **Avenir Next 400 14.0px #FFFFFF**: 01 / Our Expression 
+- [361:3250] **Avenir Next 400 14.0px #FFFFFF**: 02 / What We Make
+- [361:3251] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [I361:3252;120:3159] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [I361:3749;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [361:4220] **Italiana 400 40.0px #FFFFFF**: Built from mythology. Designed for now.
+- [361:4221] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [361:4227] **Avenir Next 400 10.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [361:4231] **Avenir Next 400 10.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [361:4235] **Avenir Next 400 10.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [371:8175] **Italiana 400 40.0px #FFFFFF**: Jewellery, lived in and made your own.
+- [371:8176] **Avenir Next 400 14.0px #FFFFFF**: AS WORN
+- [371:8177] **Avenir Next 400 14.0px #FFFFFF**: From everyday moments to standout fits—this is how the pieces come alive.
+ Tag @bhavyaramesh and show us how you wear it
+- [I371:8261;371:8183] **Avenir Next 400 8.0px #FFFFFF**: Didn’t think I was a jewellery person until this. Now it’s the first thing I reach for before stepping out...
+- [I371:8261;371:8184] **Avenir Next 700 16.0px #E4638C**: Aanya S
+- [I371:8265;371:8197] **Avenir Next 400 8.0px #FFFFFF**: Wore this once and suddenly every outfit started making more sense. It just hits different...
+- [I371:8265;371:8198] **Avenir Next 700 16.0px #E4638C**: Ritvik Kumar
+- [I371:8269;371:8211] **Avenir Next 400 8.0px #FFFFFF**: Love how it feels rooted but still so unexpected. It’s not traditional, but it still feels like home...
+- [I371:8269;371:8212] **Avenir Next 700 16.0px #E4638C**: Meher Dhall
+- [I371:8273;371:8225] **Avenir Next 400 8.0px #FFFFFF**: People keep asking where it’s from—and honestly, I like gatekeeping it a little...
+- [I371:8273;371:8226] **Avenir Next 700 16.0px #E4638C**: Ishaan R
+- [I371:8278;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [I371:8353;371:8346] **Avenir Next 700 9.0px #FFFFFF**: Discover Our Jewellery
+- [371:8363] **Avenir Next 400 10.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [371:8364] **Italiana 400 40.0px #FFFFFF**: Subscribe to Newsletter
+- [371:8372] **Avenir Next 400 12.0px #FFFFFF**: EMAIL
+- [371:8375] **Avenir Next 600 12.0px #FFFFFF**: SUBMIT
+- [371:8377] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [371:8379] **Avenir Next 600 16.0px #E4638C**: Services
+- [371:8380] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [371:8381] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [371:8382] **Avenir Next 400 8.0px #FFFFFF**: Stocklist
+- [371:8383] **Avenir Next 400 8.0px #FFFFFF**: Jewellery Care And Material
+
+- [371:8384] **Avenir Next 400 8.0px #FFFFFF**: Blogs
+- [371:8385] **Avenir Next 400 8.0px #FFFFFF**: Shipping Policy
+- [371:8386] **Avenir Next 400 8.0px #FFFFFF**: Returns & Exchange Policy
+- [371:8387] **Avenir Next 400 8.0px #FFFFFF**: Contact Us
+- [371:8388] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [371:8389] **Avenir Next 400 10.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [371:8392] **Poppins 400 8.0px #FFFFFF**: +91 8302074284
+- [371:8393] **Poppins 400 8.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [I371:8407;361:3801] **Avenir Next 500 12.0px #D0D0D0**: Rs. 15,420.00
+- [I371:8407;361:3806] **Mulish 700 20.0px #E4638C**: Chameli Sunglasses
+- [I371:8407;361:3818] **Mulish 400 10.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [I371:8408;361:4086] **Avenir Next 500 12.0px #D0D0D0**: Rs. 8,900.00
+- [I371:8408;361:4091] **Mulish 700 20.0px #E4638C**: Agni Nail Ring
+- [I371:8408;361:4103] **Mulish 400 10.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [I371:8409;361:3954] **Avenir Next 500 12.0px #D0D0D0**: Rs. 23,000.00
+- [I371:8409;361:3959] **Mulish 700 20.0px #E4638C**: Imarti Bangle
+- [I371:8409;361:3971] **Mulish 400 10.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [371:8412] **Italiana 400 40.0px #E4638C**: Wear your Subversion
+- [371:8413] **Avenir Next 400 10.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [I371:8414;369:6726] **Italiana 400 42.0px #FFFFFF**: What makes it different?
+- [I371:8414;369:6727] **Avenir Next 400 14.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [I371:8414;369:6728] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [371:8430] **Avenir Next 400 14.0px #FFFFFF**: 01 / Our Expression 
+- [371:8431] **Avenir Next 400 14.0px #FFFFFF**: 02 / What We Make
+- [371:8432] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [I371:8433;120:3159] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [I371:8434;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [371:8444] **Italiana 400 40.0px #FFFFFF**: Built from mythology. Designed for now.
+- [371:8445] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [371:8451] **Avenir Next 400 10.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [371:8455] **Avenir Next 400 10.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [371:8459] **Avenir Next 400 10.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I371:8467;120:3253] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [371:8468] **Italiana 400 40.0px #FFFFFF**: Jewellery, lived in and made your own.
+- [371:8469] **Avenir Next 400 14.0px #FFFFFF**: AS WORN
+- [371:8470] **Avenir Next 400 14.0px #FFFFFF**: From everyday moments to standout fits—this is how the pieces come alive.
+ Tag @bhavyaramesh and show us how you wear it
+- [I371:8472;371:8183] **Avenir Next 400 8.0px #FFFFFF**: Didn’t think I was a jewellery person until this. Now it’s the first thing I reach for before stepping out...
+- [I371:8472;371:8184] **Avenir Next 700 16.0px #E4638C**: Aanya S
+- [I371:8473;371:8197] **Avenir Next 400 8.0px #FFFFFF**: Wore this once and suddenly every outfit started making more sense. It just hits different...
+- [I371:8473;371:8198] **Avenir Next 700 16.0px #E4638C**: Ritvik Kumar
+- [I371:8474;371:8211] **Avenir Next 400 8.0px #FFFFFF**: Love how it feels rooted but still so unexpected. It’s not traditional, but it still feels like home...
+- [I371:8474;371:8212] **Avenir Next 700 16.0px #E4638C**: Meher Dhall
+- [I371:8475;371:8225] **Avenir Next 400 8.0px #FFFFFF**: People keep asking where it’s from—and honestly, I like gatekeeping it a little...
+- [I371:8475;371:8226] **Avenir Next 700 16.0px #E4638C**: Ishaan R
+- [I371:8476;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [I371:8483;371:8346] **Avenir Next 700 9.0px #FFFFFF**: Discover Our Jewellery
+- [371:8484] **Avenir Next 400 10.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [371:8485] **Italiana 400 40.0px #FFFFFF**: Subscribe to Newsletter
+- [371:8493] **Avenir Next 400 12.0px #FFFFFF**: EMAIL
+- [371:8496] **Avenir Next 600 12.0px #FFFFFF**: SUBMIT
+- [371:8498] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [371:8500] **Avenir Next 600 16.0px #E4638C**: Services
+- [371:8501] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [371:8502] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [371:8503] **Avenir Next 400 8.0px #FFFFFF**: Stocklist
+- [371:8504] **Avenir Next 400 8.0px #FFFFFF**: Jewellery Care And Material
+
+- [371:8505] **Avenir Next 400 8.0px #FFFFFF**: Blogs
+- [371:8506] **Avenir Next 400 8.0px #FFFFFF**: Shipping Policy
+- [371:8507] **Avenir Next 400 8.0px #FFFFFF**: Returns & Exchange Policy
+- [371:8508] **Avenir Next 400 8.0px #FFFFFF**: Contact Us
+- [371:8509] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [371:8510] **Avenir Next 400 10.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [371:8513] **Poppins 400 8.0px #FFFFFF**: +91 8302074284
+- [371:8514] **Poppins 400 8.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [371:8423] **Avenir Next 600 14.0px #FFFFFF**: Get upto 15% Off during this Independence Day Sales
+- [371:9993] **Avenir Next 400 16.0px #FFFFFF**: About
+- [371:9994] **Avenir Next 400 16.0px #FFFFFF**: Terms & Conditions
+- [371:9995] **Avenir Next 400 16.0px #FFFFFF**: Privacy Policy
+- [371:9996] **Avenir Next 400 16.0px #FFFFFF**: Retail Store
+- [371:9997] **Avenir Next 400 16.0px #FFFFFF**: Wishlist
+- [371:10019] **Avenir Next 400 16.0px #FFFFFF**: Shop
+- [371:10025] **Avenir Next 400 16.0px #FFFFFF**: All Collections
+- [371:10030] **Avenir Next 400 14.0px #FFFFFF**: Jewellery Care And Material
+- [371:10031] **Avenir Next 400 14.0px #FFFFFF**: Shipping Policy
+- [371:10032] **Avenir Next 400 14.0px #FFFFFF**: Returns & Exchange Policy
+- [371:10033] **Avenir Next 400 14.0px #FFFFFF**: Contact Us
+- [371:10034] **Avenir Next 400 14.0px #FFFFFF**: Stocklist
+- [371:10035] **Avenir Next 400 14.0px #FFFFFF**: Blogs
+- [371:10036] **Avenir Next 400 10.0px #FFFFFF**: Copyright © 2026, Bhavya Ramesh.
+- [I371:8932;361:3801] **Avenir Next 500 12.0px #D0D0D0**: Rs. 15,420.00
+- [I371:8932;361:3806] **Mulish 700 20.0px #E4638C**: Chameli Sunglasses
+- [I371:8932;361:3818] **Mulish 400 10.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [I371:8933;361:4086] **Avenir Next 500 12.0px #D0D0D0**: Rs. 8,900.00
+- [I371:8933;361:4091] **Mulish 700 20.0px #E4638C**: Agni Nail Ring
+- [I371:8933;361:4103] **Mulish 400 10.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [I371:8934;361:3954] **Avenir Next 500 12.0px #D0D0D0**: Rs. 23,000.00
+- [I371:8934;361:3959] **Mulish 700 20.0px #E4638C**: Imarti Bangle
+- [I371:8934;361:3971] **Mulish 400 10.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [371:8937] **Italiana 400 40.0px #E4638C**: Wear your Subversion
+- [371:8938] **Avenir Next 400 10.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [I371:8939;369:6726] **Italiana 400 42.0px #FFFFFF**: What makes it different?
+- [I371:8939;369:6727] **Avenir Next 400 14.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [I371:8939;369:6728] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [371:8955] **Avenir Next 400 14.0px #FFFFFF**: 01 / Our Expression 
+- [371:8956] **Avenir Next 400 14.0px #FFFFFF**: 02 / What We Make
+- [371:8957] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [I371:8958;120:3159] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [I371:8959;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [371:8969] **Italiana 400 40.0px #FFFFFF**: Built from mythology. Designed for now.
+- [371:8970] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [371:8976] **Avenir Next 400 10.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [371:8980] **Avenir Next 400 10.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [371:8984] **Avenir Next 400 10.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I371:8992;120:3253] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [371:8993] **Italiana 400 40.0px #FFFFFF**: Jewellery, lived in and made your own.
+- [371:8994] **Avenir Next 400 14.0px #FFFFFF**: AS WORN
+- [371:8995] **Avenir Next 400 14.0px #FFFFFF**: From everyday moments to standout fits—this is how the pieces come alive.
+ Tag @bhavyaramesh and show us how you wear it
+- [I371:8997;371:8183] **Avenir Next 400 8.0px #FFFFFF**: Didn’t think I was a jewellery person until this. Now it’s the first thing I reach for before stepping out...
+- [I371:8997;371:8184] **Avenir Next 700 16.0px #E4638C**: Aanya S
+- [I371:8998;371:8197] **Avenir Next 400 8.0px #FFFFFF**: Wore this once and suddenly every outfit started making more sense. It just hits different...
+- [I371:8998;371:8198] **Avenir Next 700 16.0px #E4638C**: Ritvik Kumar
+- [I371:8999;371:8211] **Avenir Next 400 8.0px #FFFFFF**: Love how it feels rooted but still so unexpected. It’s not traditional, but it still feels like home...
+- [I371:8999;371:8212] **Avenir Next 700 16.0px #E4638C**: Meher Dhall
+- [I371:9000;371:8225] **Avenir Next 400 8.0px #FFFFFF**: People keep asking where it’s from—and honestly, I like gatekeeping it a little...
+- [I371:9000;371:8226] **Avenir Next 700 16.0px #E4638C**: Ishaan R
+- [I371:9001;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [I371:9008;371:8346] **Avenir Next 700 9.0px #FFFFFF**: Discover Our Jewellery
+- [371:9009] **Avenir Next 400 10.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [371:9010] **Italiana 400 40.0px #FFFFFF**: Subscribe to Newsletter
+- [371:9018] **Avenir Next 400 12.0px #FFFFFF**: EMAIL
+- [371:9021] **Avenir Next 600 12.0px #FFFFFF**: SUBMIT
+- [371:9023] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [371:9025] **Avenir Next 600 16.0px #E4638C**: Services
+- [371:9026] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [371:9027] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [371:9028] **Avenir Next 400 8.0px #FFFFFF**: Stocklist
+- [371:9029] **Avenir Next 400 8.0px #FFFFFF**: Jewellery Care And Material
+
+- [371:9030] **Avenir Next 400 8.0px #FFFFFF**: Blogs
+- [371:9031] **Avenir Next 400 8.0px #FFFFFF**: Shipping Policy
+- [371:9032] **Avenir Next 400 8.0px #FFFFFF**: Returns & Exchange Policy
+- [371:9033] **Avenir Next 400 8.0px #FFFFFF**: Contact Us
+- [371:9034] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [371:9035] **Avenir Next 400 10.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [371:9038] **Poppins 400 8.0px #FFFFFF**: +91 8302074284
+- [371:9039] **Poppins 400 8.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [371:8948] **Avenir Next 600 14.0px #FFFFFF**: Get upto 15% Off during this Independence Day Sales
+- [371:10054] **Avenir Next 400 16.0px #FFFFFF**: Shop
+- [371:10059] **Avenir Next 400 14.0px #FFFFFF**: Shop All
+- [371:10060] **Avenir Next 400 14.0px #FFFFFF**: Ear Clips
+- [371:10061] **Avenir Next 400 14.0px #FFFFFF**: Sunglasses
+- [371:10062] **Avenir Next 400 14.0px #FFFFFF**: Chains
+- [371:10063] **Avenir Next 400 14.0px #FFFFFF**: Nail Rings
+- [371:10064] **Avenir Next 400 14.0px #FFFFFF**: Hair Accessories
+- [371:10065] **Avenir Next 400 14.0px #FFFFFF**: Ear Rings
+- [371:10066] **Avenir Next 400 14.0px #FFFFFF**: Webbed Fingers
+- [371:10067] **Avenir Next 400 14.0px #FFFFFF**: Rings
+- [371:10068] **Avenir Next 400 14.0px #FFFFFF**: Anklets
+- [371:10069] **Avenir Next 400 14.0px #FFFFFF**: Wrist Wear
+- [371:10070] **Avenir Next 400 14.0px #FFFFFF**: Nose Pins
+- [371:10071] **Avenir Next 400 14.0px #FFFFFF**: Neck Pieces
+- [371:10072] **Avenir Next 400 14.0px #FFFFFF**: Palm Cuffs
+- [371:10073] **Avenir Next 400 10.0px #FFFFFF**: Copyright © 2026, Bhavya Ramesh.
+- [I371:9457;361:3801] **Avenir Next 500 12.0px #D0D0D0**: Rs. 15,420.00
+- [I371:9457;361:3806] **Mulish 700 20.0px #E4638C**: Chameli Sunglasses
+- [I371:9457;361:3818] **Mulish 400 10.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [I371:9458;361:4086] **Avenir Next 500 12.0px #D0D0D0**: Rs. 8,900.00
+- [I371:9458;361:4091] **Mulish 700 20.0px #E4638C**: Agni Nail Ring
+- [I371:9458;361:4103] **Mulish 400 10.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [I371:9459;361:3954] **Avenir Next 500 12.0px #D0D0D0**: Rs. 23,000.00
+- [I371:9459;361:3959] **Mulish 700 20.0px #E4638C**: Imarti Bangle
+- [I371:9459;361:3971] **Mulish 400 10.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [371:9462] **Italiana 400 40.0px #E4638C**: Wear your Subversion
+- [371:9463] **Avenir Next 400 10.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [I371:9464;369:6726] **Italiana 400 42.0px #FFFFFF**: What makes it different?
+- [I371:9464;369:6727] **Avenir Next 400 14.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [I371:9464;369:6728] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [371:9480] **Avenir Next 400 14.0px #FFFFFF**: 01 / Our Expression 
+- [371:9481] **Avenir Next 400 14.0px #FFFFFF**: 02 / What We Make
+- [371:9482] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [I371:9483;120:3159] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [I371:9484;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [371:9494] **Italiana 400 40.0px #FFFFFF**: Built from mythology. Designed for now.
+- [371:9495] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [371:9501] **Avenir Next 400 10.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [371:9505] **Avenir Next 400 10.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [371:9509] **Avenir Next 400 10.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I371:9517;120:3253] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [371:9518] **Italiana 400 40.0px #FFFFFF**: Jewellery, lived in and made your own.
+- [371:9519] **Avenir Next 400 14.0px #FFFFFF**: AS WORN
+- [371:9520] **Avenir Next 400 14.0px #FFFFFF**: From everyday moments to standout fits—this is how the pieces come alive.
+ Tag @bhavyaramesh and show us how you wear it
+- [I371:9522;371:8183] **Avenir Next 400 8.0px #FFFFFF**: Didn’t think I was a jewellery person until this. Now it’s the first thing I reach for before stepping out...
+- [I371:9522;371:8184] **Avenir Next 700 16.0px #E4638C**: Aanya S
+- [I371:9523;371:8197] **Avenir Next 400 8.0px #FFFFFF**: Wore this once and suddenly every outfit started making more sense. It just hits different...
+- [I371:9523;371:8198] **Avenir Next 700 16.0px #E4638C**: Ritvik Kumar
+- [I371:9524;371:8211] **Avenir Next 400 8.0px #FFFFFF**: Love how it feels rooted but still so unexpected. It’s not traditional, but it still feels like home...
+- [I371:9524;371:8212] **Avenir Next 700 16.0px #E4638C**: Meher Dhall
+- [I371:9525;371:8225] **Avenir Next 400 8.0px #FFFFFF**: People keep asking where it’s from—and honestly, I like gatekeeping it a little...
+- [I371:9525;371:8226] **Avenir Next 700 16.0px #E4638C**: Ishaan R
+- [I371:9526;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [I371:9533;371:8346] **Avenir Next 700 9.0px #FFFFFF**: Discover Our Jewellery
+- [371:9534] **Avenir Next 400 10.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [371:9535] **Italiana 400 40.0px #FFFFFF**: Subscribe to Newsletter
+- [371:9543] **Avenir Next 400 12.0px #FFFFFF**: EMAIL
+- [371:9546] **Avenir Next 600 12.0px #FFFFFF**: SUBMIT
+- [371:9548] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [371:9550] **Avenir Next 600 16.0px #E4638C**: Services
+- [371:9551] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [371:9552] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [371:9553] **Avenir Next 400 8.0px #FFFFFF**: Stocklist
+- [371:9554] **Avenir Next 400 8.0px #FFFFFF**: Jewellery Care And Material
+
+- [371:9555] **Avenir Next 400 8.0px #FFFFFF**: Blogs
+- [371:9556] **Avenir Next 400 8.0px #FFFFFF**: Shipping Policy
+- [371:9557] **Avenir Next 400 8.0px #FFFFFF**: Returns & Exchange Policy
+- [371:9558] **Avenir Next 400 8.0px #FFFFFF**: Contact Us
+- [371:9559] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [371:9560] **Avenir Next 400 10.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [371:9563] **Poppins 400 8.0px #FFFFFF**: +91 8302074284
+- [371:9564] **Poppins 400 8.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [371:9473] **Avenir Next 600 14.0px #FFFFFF**: Get upto 15% Off during this Independence Day Sales
+- [371:10106] **Avenir Next 400 16.0px #FFFFFF**: ALL COLLECTIONS
+- [371:10111] **Avenir Next 400 10.0px #FFFFFF**: Copyright © 2026, Bhavya Ramesh.
+- [371:10113] **Avenir Next 400 14.0px #FFFFFF**: Gilga
+- [371:10114] **Avenir Next 400 14.0px #FFFFFF**: Naraka
+- [371:10115] **Avenir Next 400 14.0px #FFFFFF**: Ancient Aliens
+- [371:10116] **Avenir Next 400 14.0px #FFFFFF**: Jalebi
+- [371:10117] **Avenir Next 400 14.0px #FFFFFF**: Glarekillers
+- [371:10118] **Avenir Next 400 14.0px #FFFFFF**: Darlings
+- [371:10119] **Avenir Next 400 14.0px #FFFFFF**: HARMONY
+- [371:10120] **Avenir Next 400 14.0px #FFFFFF**: POISON
+- [371:10121] **Avenir Next 400 14.0px #FFFFFF**: Bhavya x Rosh - Nail Rings
+- [361:3379] **Avenir Next 500 14.0px #D0D0D0**: Rs. 8,900.00
+- [361:3383] **Mulish 700 24.0px #E4638C**: Agni Nail Ring
+- [361:3395] **Mulish 400 12.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [361:3408] **Avenir Next 500 14.0px #D0D0D0**: Rs. 23,000.00
+- [361:3413] **Mulish 700 24.0px #E4638C**: Imarti Bangle
+- [361:3425] **Mulish 400 12.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [I361:3226;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [361:3225] **Avenir Next 400 14.0px #FFFFFF**: 02 / What We Make
+- [361:3221] **Avenir Next 400 10.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [361:3222] **Avenir Next 400 14.0px #FFFFFF**: 01 / Our Expression 
+- [I361:3223;120:3159] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [176:5708] **Inter 400 65.0px #FFFFFF**: Lit the Jewellery on Hower
+- [176:5710] **Inter 400 65.0px #FFFFFF**: hover the mouse and the color of the stones will change
+- [176:5711] **Inter 400 65.0px #FFFFFF**: On scroll the size of the logo become bigger
+- [176:5712] **Inter 400 65.0px #FFFFFF**: The product can be video- See it in action
+- [176:5713] **Inter 400 65.0px #FFFFFF**: Scroll the product in the PLP section itself
+- [176:5714] **Inter 400 65.0px #FFFFFF**: Free hanging of the products all over the page and you can click and go to the PDP
+- [176:5709] **Inter 400 65.0px #FFFFFF**: Keep the lotus constant while scrolling
+- [I125:3617;120:3159] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [125:3583] **Italiana 400 40.0px #E4638C**: Wear your Subversion
+- [125:3584] **Avenir Next 400 10.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [125:3587] **Avenir Next 700 10.0px #FFFFFF**: CLAIM YOUR ARMOUR
+- [125:3594] **Avenir Next 400 14.0px #FFFFFF**: 02 / What We Make
+- [125:3595] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [I125:3596;120:2959;120:2691] **Mulish 700 14.0px #E4638C**: Dinero Sunglasses
+- [I125:3596;120:2959;120:2703] **Mulish 400 7.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I125:3596;120:2959;120:2704] **Avenir Next 500 10.0px #D0D0D0**: Rs. 14,420.00
+- [I125:3596;120:3039;120:2691] **Mulish 700 14.0px #E4638C**: Dinero Sunglasses
+- [I125:3596;120:3039;120:2703] **Mulish 400 7.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I125:3596;120:3039;120:2704] **Avenir Next 500 10.0px #D0D0D0**: Rs. 14,420.00
+- [I125:3596;120:2979;120:2765] **Mulish 700 14.0px #E4638C**: Rasmalai Hairdrip
+- [I125:3596;120:2979;120:2777] **Mulish 400 7.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I125:3596;120:2979;120:2778] **Avenir Next 500 10.0px #D0D0D0**: Rs. 9,500.00
+- [I125:3596;120:3040;120:2765] **Mulish 700 14.0px #E4638C**: Rasmalai Hairdrip
+- [I125:3596;120:3040;120:2777] **Mulish 400 7.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I125:3596;120:3040;120:2778] **Avenir Next 500 10.0px #D0D0D0**: Rs. 9,500.00
+- [I125:3596;120:2999;120:2809] **Mulish 700 14.0px #E4638C**: Tasrati Bracelet
+- [I125:3596;120:2999;120:2821] **Mulish 400 7.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I125:3596;120:2999;120:2822] **Avenir Next 500 10.0px #D0D0D0**: Rs. 7,500.00
+- [I125:3596;120:3041;120:2809] **Mulish 700 14.0px #E4638C**: Tasrati Bracelet
+- [I125:3596;120:3041;120:2821] **Mulish 400 7.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I125:3596;120:3041;120:2822] **Avenir Next 500 10.0px #D0D0D0**: Rs. 7,500.00
+- [I125:3596;120:3019;120:2853] **Mulish 700 14.0px #E4638C**: Lovelocked Ring
+- [I125:3596;120:3019;120:2865] **Mulish 400 7.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I125:3596;120:3019;120:2866] **Avenir Next 500 10.0px #D0D0D0**: Rs. 5,969.00
+- [I125:3596;120:3042;120:2853] **Mulish 700 14.0px #E4638C**: Lovelocked Ring
+- [I125:3596;120:3042;120:2865] **Mulish 400 7.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I125:3596;120:3042;120:2866] **Avenir Next 500 10.0px #D0D0D0**: Rs. 5,969.00
+- [I125:3607;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [125:3620] **Italiana 400 40.0px #FFFFFF**: Built from mythology. Designed for now.
+- [125:3621] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [125:3627] **Avenir Next 400 10.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [125:3631] **Avenir Next 400 10.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [125:3635] **Avenir Next 400 10.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I125:3644;120:3253] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [125:3646] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [125:3647] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [125:3648] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [125:3649] **Avenir Next 400 10.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [125:3663] **Avenir Next 400 10.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [125:3664] **Avenir Next 500 20.0px #E4638C**: Jalebi
+- [I125:3666;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [125:3668] **Avenir Next 400 10.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [125:3669] **Avenir Next 500 20.0px #E4638C**: Sunglasses
+- [I125:3671;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [125:3673] **Avenir Next 400 10.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [125:3674] **Avenir Next 500 20.0px #E4638C**: Ancient Aliens
+- [I125:3676;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [I125:3677;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [125:3678] **Italiana 400 40.0px #FFFFFF**: Love from the community
+- [125:3679] **Italiana 400 40.0px #FFFFFF**: Subscribe to Newsletter
+- [125:3688] **Avenir Next 400 12.0px #FFFFFF**: EMAIL
+- [125:3691] **Avenir Next 600 12.0px #FFFFFF**: SUBMIT
+- [125:3693] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [125:3695] **Avenir Next 600 16.0px #E4638C**: Services
+- [125:3696] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [125:3697] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [125:3698] **Avenir Next 400 8.0px #FFFFFF**: Stocklist
+- [125:3699] **Avenir Next 400 8.0px #FFFFFF**: Jewellery Care And Material
+
+- [125:3700] **Avenir Next 400 8.0px #FFFFFF**: Blogs
+- [125:3701] **Avenir Next 400 8.0px #FFFFFF**: Shipping Policy
+- [125:3702] **Avenir Next 400 8.0px #FFFFFF**: Returns & Exchange Policy
+- [125:3703] **Avenir Next 400 8.0px #FFFFFF**: Contact Us
+- [125:3704] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [125:3705] **Avenir Next 400 10.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [125:3708] **Poppins 400 8.0px #FFFFFF**: +91 8302074284
+- [125:3709] **Poppins 400 8.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [125:3718] **Avenir Next 400 10.0px #FFFFFF**: Love how it feels rooted but still so different from anything I’ve seen. It’s tradition, but make it bold.
+- [125:3719] **Avenir Next 500 16.0px #E4638C**: Sarvi Mehta
+- [125:3735] **Avenir Next 400 10.0px #FFFFFF**: Lowkey feels like I’m wearing something from another planet. Obsessed.
+- [125:3736] **Avenir Next 500 16.0px #E4638C**: Charu Bhatia
+- [125:3752] **Avenir Next 400 10.0px #FFFFFF**: I’ve never owned jewellery that feels this me. It’s not just an accessory, it’s a whole personality.
+- [125:3753] **Avenir Next 500 16.0px #E4638C**: Somya Gupta
+- [I157:5581;125:3384] **Avenir Next 700 10.0px #FFFFFF**: WRITE YOUR REVIEW
+- [125:3969] **Avenir Next 400 16.0px #FFFFFF**: About
+- [125:3972] **Avenir Next 400 16.0px #FFFFFF**: Terms & Conditions
+- [125:3973] **Avenir Next 400 16.0px #FFFFFF**: Privacy Policy
+- [125:3974] **Avenir Next 400 16.0px #FFFFFF**: Retail Store
+- [125:3975] **Avenir Next 400 16.0px #FFFFFF**: Wishlist
+- [125:3970] **Avenir Next 400 16.0px #FFFFFF**: Shop
+- [125:3971] **Avenir Next 400 16.0px #FFFFFF**: All Collections
+- [125:3976] **Avenir Next 400 14.0px #FFFFFF**: Jewellery Care And Material
+- [125:4000] **Avenir Next 400 14.0px #FFFFFF**: Shipping Policy
+- [125:4001] **Avenir Next 400 14.0px #FFFFFF**: Returns & Exchange Policy
+- [125:4002] **Avenir Next 400 14.0px #FFFFFF**: Contact Us
+- [125:4003] **Avenir Next 400 14.0px #FFFFFF**: Stocklist
+- [125:4004] **Avenir Next 400 14.0px #FFFFFF**: Blogs
+- [125:5101] **Avenir Next 400 10.0px #FFFFFF**: Copyright © 2026, Bhavya Ramesh.
+- [125:3610] **Avenir Next 600 14.0px #FFFFFF**: Get upto 15% Off during this Independence Day Sales
+- [I125:4458;120:3159] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [125:4461] **Italiana 400 40.0px #E4638C**: Wear your Subversion
+- [125:4462] **Avenir Next 400 10.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [125:4465] **Avenir Next 700 10.0px #FFFFFF**: CLAIM YOUR ARMOUR
+- [125:4471] **Avenir Next 400 14.0px #FFFFFF**: 01 / Our Expression 
+- [125:4472] **Avenir Next 400 14.0px #FFFFFF**: 02 / What We Make
+- [125:4473] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [I125:4474;120:2959;120:2691] **Mulish 700 14.0px #E4638C**: Dinero Sunglasses
+- [I125:4474;120:2959;120:2703] **Mulish 400 7.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I125:4474;120:2959;120:2704] **Avenir Next 500 10.0px #D0D0D0**: Rs. 14,420.00
+- [I125:4474;120:3039;120:2691] **Mulish 700 14.0px #E4638C**: Dinero Sunglasses
+- [I125:4474;120:3039;120:2703] **Mulish 400 7.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I125:4474;120:3039;120:2704] **Avenir Next 500 10.0px #D0D0D0**: Rs. 14,420.00
+- [I125:4474;120:2979;120:2765] **Mulish 700 14.0px #E4638C**: Rasmalai Hairdrip
+- [I125:4474;120:2979;120:2777] **Mulish 400 7.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I125:4474;120:2979;120:2778] **Avenir Next 500 10.0px #D0D0D0**: Rs. 9,500.00
+- [I125:4474;120:3040;120:2765] **Mulish 700 14.0px #E4638C**: Rasmalai Hairdrip
+- [I125:4474;120:3040;120:2777] **Mulish 400 7.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I125:4474;120:3040;120:2778] **Avenir Next 500 10.0px #D0D0D0**: Rs. 9,500.00
+- [I125:4474;120:2999;120:2809] **Mulish 700 14.0px #E4638C**: Tasrati Bracelet
+- [I125:4474;120:2999;120:2821] **Mulish 400 7.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I125:4474;120:2999;120:2822] **Avenir Next 500 10.0px #D0D0D0**: Rs. 7,500.00
+- [I125:4474;120:3041;120:2809] **Mulish 700 14.0px #E4638C**: Tasrati Bracelet
+- [I125:4474;120:3041;120:2821] **Mulish 400 7.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I125:4474;120:3041;120:2822] **Avenir Next 500 10.0px #D0D0D0**: Rs. 7,500.00
+- [I125:4474;120:3019;120:2853] **Mulish 700 14.0px #E4638C**: Lovelocked Ring
+- [I125:4474;120:3019;120:2865] **Mulish 400 7.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I125:4474;120:3019;120:2866] **Avenir Next 500 10.0px #D0D0D0**: Rs. 5,969.00
+- [I125:4474;120:3042;120:2853] **Mulish 700 14.0px #E4638C**: Lovelocked Ring
+- [I125:4474;120:3042;120:2865] **Mulish 400 7.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I125:4474;120:3042;120:2866] **Avenir Next 500 10.0px #D0D0D0**: Rs. 5,969.00
+- [I125:4485;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [125:4507] **Italiana 400 40.0px #FFFFFF**: Built from mythology. Designed for now.
+- [125:4508] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [125:4514] **Avenir Next 400 10.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [125:4518] **Avenir Next 400 10.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [125:4522] **Avenir Next 400 10.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I125:4531;120:3253] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [125:4533] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [125:4534] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [125:4535] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [125:4536] **Avenir Next 400 10.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [125:4550] **Avenir Next 400 10.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [125:4551] **Avenir Next 500 20.0px #E4638C**: Jalebi
+- [I125:4553;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [125:4555] **Avenir Next 400 10.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [125:4556] **Avenir Next 500 20.0px #E4638C**: Sunglasses
+- [I125:4558;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [125:4560] **Avenir Next 400 10.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [125:4561] **Avenir Next 500 20.0px #E4638C**: Ancient Aliens
+- [I125:4563;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [I125:4564;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [125:4565] **Italiana 400 40.0px #FFFFFF**: Love from the community
+- [125:4566] **Italiana 400 40.0px #FFFFFF**: Subscribe to Newsletter
+- [125:4575] **Avenir Next 400 12.0px #FFFFFF**: EMAIL
+- [125:4578] **Avenir Next 600 12.0px #FFFFFF**: SUBMIT
+- [125:4580] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [125:4582] **Avenir Next 600 16.0px #E4638C**: Services
+- [125:4583] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [125:4584] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [125:4585] **Avenir Next 400 8.0px #FFFFFF**: Stocklist
+- [125:4586] **Avenir Next 400 8.0px #FFFFFF**: Jewellery Care And Material
+
+- [125:4587] **Avenir Next 400 8.0px #FFFFFF**: Blogs
+- [125:4588] **Avenir Next 400 8.0px #FFFFFF**: Shipping Policy
+- [125:4589] **Avenir Next 400 8.0px #FFFFFF**: Returns & Exchange Policy
+- [125:4590] **Avenir Next 400 8.0px #FFFFFF**: Contact Us
+- [125:4591] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [125:4592] **Avenir Next 400 10.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [125:4595] **Poppins 400 8.0px #FFFFFF**: +91 8302074284
+- [125:4596] **Poppins 400 8.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [125:4605] **Avenir Next 400 10.0px #FFFFFF**: Love how it feels rooted but still so different from anything I’ve seen. It’s tradition, but make it bold.
+- [125:4606] **Avenir Next 500 16.0px #E4638C**: Sarvi Mehta
+- [125:4622] **Avenir Next 400 10.0px #FFFFFF**: Lowkey feels like I’m wearing something from another planet. Obsessed.
+- [125:4623] **Avenir Next 500 16.0px #E4638C**: Charu Bhatia
+- [125:4639] **Avenir Next 400 10.0px #FFFFFF**: I’ve never owned jewellery that feels this me. It’s not just an accessory, it’s a whole personality.
+- [125:4640] **Avenir Next 500 16.0px #E4638C**: Somya Gupta
+- [125:3593] **Avenir Next 400 14.0px #FFFFFF**: 01 / Our Expression 
+- [I157:5591;125:3384] **Avenir Next 700 10.0px #FFFFFF**: WRITE YOUR REVIEW
+- [125:4679] **Avenir Next 400 16.0px #FFFFFF**: Shop
+- [125:3977] **Avenir Next 400 14.0px #FFFFFF**: Shop All
+- [125:3979] **Avenir Next 400 14.0px #FFFFFF**: Ear Clips
+- [125:3980] **Avenir Next 400 14.0px #FFFFFF**: Sunglasses
+- [125:3982] **Avenir Next 400 14.0px #FFFFFF**: Chains
+- [125:3983] **Avenir Next 400 14.0px #FFFFFF**: Nail Rings
+- [125:3985] **Avenir Next 400 14.0px #FFFFFF**: Hair Accessories
+- [125:3986] **Avenir Next 400 14.0px #FFFFFF**: Ear Rings
+- [125:3988] **Avenir Next 400 14.0px #FFFFFF**: Webbed Fingers
+- [125:3989] **Avenir Next 400 14.0px #FFFFFF**: Rings
+- [125:3991] **Avenir Next 400 14.0px #FFFFFF**: Anklets
+- [125:3992] **Avenir Next 400 14.0px #FFFFFF**: Wrist Wear
+- [125:3994] **Avenir Next 400 14.0px #FFFFFF**: Nose Pins
+- [125:3995] **Avenir Next 400 14.0px #FFFFFF**: Neck Pieces
+- [125:3997] **Avenir Next 400 14.0px #FFFFFF**: Palm Cuffs
+- [125:5100] **Avenir Next 400 10.0px #FFFFFF**: Copyright © 2026, Bhavya Ramesh.
+- [125:4488] **Avenir Next 600 14.0px #FFFFFF**: Get upto 15% Off during this Independence Day Sales
+- [I125:5105;120:3159] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [125:5108] **Italiana 400 40.0px #E4638C**: Wear your Subversion
+- [125:5109] **Avenir Next 400 10.0px #FFFFFF**: Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.
+- [125:5112] **Avenir Next 700 10.0px #FFFFFF**: CLAIM YOUR ARMOUR
+- [125:5118] **Avenir Next 400 14.0px #FFFFFF**: 01 / Our Expression 
+- [125:5119] **Avenir Next 400 14.0px #FFFFFF**: 02 / What We Make
+- [125:5120] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [I125:5121;120:2959;120:2691] **Mulish 700 14.0px #E4638C**: Dinero Sunglasses
+- [I125:5121;120:2959;120:2703] **Mulish 400 7.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I125:5121;120:2959;120:2704] **Avenir Next 500 10.0px #D0D0D0**: Rs. 14,420.00
+- [I125:5121;120:3039;120:2691] **Mulish 700 14.0px #E4638C**: Dinero Sunglasses
+- [I125:5121;120:3039;120:2703] **Mulish 400 7.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [I125:5121;120:3039;120:2704] **Avenir Next 500 10.0px #D0D0D0**: Rs. 14,420.00
+- [I125:5121;120:2979;120:2765] **Mulish 700 14.0px #E4638C**: Rasmalai Hairdrip
+- [I125:5121;120:2979;120:2777] **Mulish 400 7.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I125:5121;120:2979;120:2778] **Avenir Next 500 10.0px #D0D0D0**: Rs. 9,500.00
+- [I125:5121;120:3040;120:2765] **Mulish 700 14.0px #E4638C**: Rasmalai Hairdrip
+- [I125:5121;120:3040;120:2777] **Mulish 400 7.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [I125:5121;120:3040;120:2778] **Avenir Next 500 10.0px #D0D0D0**: Rs. 9,500.00
+- [I125:5121;120:2999;120:2809] **Mulish 700 14.0px #E4638C**: Tasrati Bracelet
+- [I125:5121;120:2999;120:2821] **Mulish 400 7.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I125:5121;120:2999;120:2822] **Avenir Next 500 10.0px #D0D0D0**: Rs. 7,500.00
+- [I125:5121;120:3041;120:2809] **Mulish 700 14.0px #E4638C**: Tasrati Bracelet
+- [I125:5121;120:3041;120:2821] **Mulish 400 7.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [I125:5121;120:3041;120:2822] **Avenir Next 500 10.0px #D0D0D0**: Rs. 7,500.00
+- [I125:5121;120:3019;120:2853] **Mulish 700 14.0px #E4638C**: Lovelocked Ring
+- [I125:5121;120:3019;120:2865] **Mulish 400 7.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I125:5121;120:3019;120:2866] **Avenir Next 500 10.0px #D0D0D0**: Rs. 5,969.00
+- [I125:5121;120:3042;120:2853] **Mulish 700 14.0px #E4638C**: Lovelocked Ring
+- [I125:5121;120:3042;120:2865] **Mulish 400 7.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [I125:5121;120:3042;120:2866] **Avenir Next 500 10.0px #D0D0D0**: Rs. 5,969.00
+- [I125:5132;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [125:5154] **Italiana 400 40.0px #FFFFFF**: Built from mythology. Designed for now.
+- [125:5155] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [125:5161] **Avenir Next 400 10.0px #FFFFFF**: Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ram
+- [125:5165] **Avenir Next 400 10.0px #FFFFFF**: Rooted in the values of Indian culture, we foster a sense of community and craftsmanship while continuously pushing the 
+- [125:5169] **Avenir Next 400 10.0px #FFFFFF**: Operating from our warehouse in Jaipur, we proudly employ a team of 40 skilled artisans and 10 dedicated workers who con
+- [I125:5178;120:3253] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [125:5180] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [125:5181] **Avenir Next 400 14.0px #FFFFFF**: 03 / Why We Exist 
+- [125:5182] **Avenir Next 400 10.0px #FFFFFF**: Sculptural pieces designed to stand out, not blend in. Inspired by mythology, movement, and modern identity. Crafted to 
+- [125:5183] **Avenir Next 400 10.0px #FFFFFF**: Exciting news and inspiration on all things lighting – straight to your inbox.
+- [125:5197] **Avenir Next 400 10.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [125:5198] **Avenir Next 500 20.0px #E4638C**: Jalebi
+- [I125:5200;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [125:5202] **Avenir Next 400 10.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [125:5203] **Avenir Next 500 20.0px #E4638C**: Sunglasses
+- [I125:5205;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [125:5207] **Avenir Next 400 10.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [125:5208] **Avenir Next 500 20.0px #E4638C**: Ancient Aliens
+- [I125:5210;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [I125:5211;120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [125:5212] **Italiana 400 40.0px #FFFFFF**: Love from the community
+- [125:5213] **Italiana 400 40.0px #FFFFFF**: Subscribe to Newsletter
+- [125:5222] **Avenir Next 400 12.0px #FFFFFF**: EMAIL
+- [125:5225] **Avenir Next 600 12.0px #FFFFFF**: SUBMIT
+- [125:5227] **Avenir Next 400 10.0px #FFFFFF**: I ACCEPT THE PRIVACY POLICY
+- [125:5229] **Avenir Next 600 16.0px #E4638C**: Services
+- [125:5230] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [125:5231] **Avenir Next 400 8.0px #FFFFFF**: Search
+- [125:5232] **Avenir Next 400 8.0px #FFFFFF**: Stocklist
+- [125:5233] **Avenir Next 400 8.0px #FFFFFF**: Jewellery Care And Material
+
+- [125:5234] **Avenir Next 400 8.0px #FFFFFF**: Blogs
+- [125:5235] **Avenir Next 400 8.0px #FFFFFF**: Shipping Policy
+- [125:5236] **Avenir Next 400 8.0px #FFFFFF**: Returns & Exchange Policy
+- [125:5237] **Avenir Next 400 8.0px #FFFFFF**: Contact Us
+- [125:5238] **Avenir Next 600 16.0px #E4638C**: Get in Touch
+- [125:5239] **Avenir Next 400 10.0px #FFFFFF**: Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+- [125:5242] **Poppins 400 8.0px #FFFFFF**: +91 8302074284
+- [125:5243] **Poppins 400 8.0px #FFFFFF**:  info@bhavyaramesh.com
+
+- [125:5257] **Avenir Next 400 10.0px #FFFFFF**: Love how it feels rooted but still so different from anything I’ve seen. It’s tradition, but make it bold.
+- [125:5258] **Avenir Next 500 16.0px #E4638C**: Sarvi Mehta
+- [125:5274] **Avenir Next 400 10.0px #FFFFFF**: Lowkey feels like I’m wearing something from another planet. Obsessed.
+- [125:5275] **Avenir Next 500 16.0px #E4638C**: Charu Bhatia
+- [125:5291] **Avenir Next 400 10.0px #FFFFFF**: I’ve never owned jewellery that feels this me. It’s not just an accessory, it’s a whole personality.
+- [125:5292] **Avenir Next 500 16.0px #E4638C**: Somya Gupta
+- [I157:5601;125:3384] **Avenir Next 700 10.0px #FFFFFF**: WRITE YOUR REVIEW
+- [125:5246] **Avenir Next 400 16.0px #FFFFFF**: ALL COLLECTIONS
+- [125:5320] **Avenir Next 400 10.0px #FFFFFF**: Copyright © 2026, Bhavya Ramesh.
+- [125:3978] **Avenir Next 400 14.0px #FFFFFF**: Gilga
+- [125:3981] **Avenir Next 400 14.0px #FFFFFF**: Naraka
+- [125:3984] **Avenir Next 400 14.0px #FFFFFF**: Ancient Aliens
+- [125:3987] **Avenir Next 400 14.0px #FFFFFF**: Jalebi
+- [125:3990] **Avenir Next 400 14.0px #FFFFFF**: Glarekillers
+- [125:3993] **Avenir Next 400 14.0px #FFFFFF**: Darlings
+- [125:3996] **Avenir Next 400 14.0px #FFFFFF**: HARMONY
+- [125:3998] **Avenir Next 400 14.0px #FFFFFF**: POISON
+- [125:3999] **Avenir Next 400 14.0px #FFFFFF**: Bhavya x Rosh - Nail Rings
+- [125:5135] **Avenir Next 600 14.0px #FFFFFF**: Get upto 15% Off during this Independence Day Sales
+- [120:1941] **Italiana 400 40.0px #E4638C**: Wear your Subversion
+- [120:2691] **Mulish 700 14.0px #E4638C**: Dinero Sunglasses
+- [120:2703] **Mulish 400 7.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [120:2704] **Avenir Next 500 10.0px #D0D0D0**: Rs. 14,420.00
+- [120:2733] **Mulish 700 14.0px #E4638C**: Dinero Sunglasses
+- [120:2745] **Mulish 400 7.0px #D0D0D0**: For those who see power, not just style. They  are built to make every gaze count.
+- [120:2746] **Avenir Next 500 10.0px #D0D0D0**: Rs. 14,420.00
+- [120:2765] **Mulish 700 14.0px #E4638C**: Rasmalai Hairdrip
+- [120:2777] **Mulish 400 7.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [120:2778] **Avenir Next 500 10.0px #D0D0D0**: Rs. 9,500.00
+- [120:2788] **Mulish 700 14.0px #E4638C**: Rasmalai Hairdrip
+- [120:2800] **Mulish 400 7.0px #D0D0D0**: Peacock grace, distilled into a single radiant drip.
+- [120:2801] **Avenir Next 500 10.0px #D0D0D0**: Rs. 9,500.00
+- [120:2809] **Mulish 700 14.0px #E4638C**: Tasrati Bracelet
+- [120:2821] **Mulish 400 7.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [120:2822] **Avenir Next 500 10.0px #D0D0D0**: Rs. 7,500.00
+- [120:2900] **Mulish 700 14.0px #E4638C**: Tasrati Bracelet
+- [120:2912] **Mulish 400 7.0px #D0D0D0**: Tasrati defines delicacy and slickness.
+- [120:2913] **Avenir Next 500 10.0px #D0D0D0**: Rs. 7,500.00
+- [120:2853] **Mulish 700 14.0px #E4638C**: Lovelocked Ring
+- [120:2865] **Mulish 400 7.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [120:2866] **Avenir Next 500 10.0px #D0D0D0**: Rs. 5,969.00
+- [120:2940] **Mulish 700 14.0px #E4638C**: Lovelocked Ring
+- [120:2952] **Mulish 400 7.0px #D0D0D0**: A hidden heart, two souls, and a promise sealed forever.
+- [120:2953] **Avenir Next 500 10.0px #D0D0D0**: Rs. 5,969.00
+- [120:3148] **Avenir Next 400 12.0px #FFFFFF**: View More
+- [120:3154] **Avenir Next 400 12.0px #E4638C**: View More
+- [120:3159] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [120:3165] **Italiana 400 40.0px #FFFFFF**: Sublime silverware for a fluid world. Crafted for expression, worn for oneness.
+- [120:3253] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [123:3297] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [123:3299] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [123:3301] **Avenir Next 600 10.0px #FFFFFF**: NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT ADORNMENT • EXPRESSION • NOT 
+- [196:1814] **Avenir Next 400 12.0px #FFFFFF**: The Archive
+- [196:1822] **Avenir Next 400 12.0px #FFFFFF**: GilGa
+- [196:1824] **Avenir Next 400 12.0px #FFFFFF**: Naraka
+- [196:1825] **Avenir Next 400 12.0px #FFFFFF**: Ancient Aliens
+- [196:1826] **Avenir Next 400 12.0px #FFFFFF**: Jalebi
+- [196:1827] **Avenir Next 400 12.0px #FFFFFF**: Glarekillers
+- [196:1828] **Avenir Next 400 12.0px #FFFFFF**: Darlings
+- [196:1829] **Avenir Next 400 12.0px #FFFFFF**: Harmony
+- [196:1836] **Avenir Next 400 12.0px #FFFFFF**: POISON
+- [196:1842] **Avenir Next 400 12.0px #FFFFFF**: Bhavya x Rosh - Nail Rings
+- [199:1302] **Avenir Next 400 12.0px #FFFFFF**: The Archive
+- [199:1306] **Avenir Next 400 12.0px #FFFFFF**: GilGa
+- [199:1307] **Avenir Next 400 12.0px #FFFFFF**: Naraka
+- [199:1308] **Avenir Next 400 12.0px #FFFFFF**: Ancient Aliens
+- [199:1309] **Avenir Next 400 12.0px #FFFFFF**: Jalebi
+- [199:1310] **Avenir Next 400 12.0px #FFFFFF**: Glarekillers
+- [199:1311] **Avenir Next 400 12.0px #FFFFFF**: Darlings
+- [199:1312] **Avenir Next 400 12.0px #FFFFFF**: Harmony
+- [199:1313] **Avenir Next 400 12.0px #FFFFFF**: POISON
+- [199:1314] **Avenir Next 400 12.0px #FFFFFF**: Bhavya x Rosh - Nail Rings
+- [241:1729] **Avenir Next 400 12.0px #FFFFFF**: Jewellery
+- [241:1769] **Avenir Next 400 12.0px #FFFFFF**: Jewellery
+- [241:1777] **Avenir Next 700 12.0px #FFFFFF**: Occasion Wear
+- [241:1786] **Avenir Next 400 10.0px #FFFFFF**: Neckpieces
+- [241:1787] **Avenir Next 400 10.0px #FFFFFF**: Anklets
+- [241:1788] **Avenir Next 400 10.0px #FFFFFF**: Brooches
+- [241:1789] **Avenir Next 400 10.0px #FFFFFF**: Cufflinks
+- [241:1774] **Avenir Next 700 12.0px #FFFFFF**: Everyday Essentials
+- [241:1762] **Avenir Next 400 10.0px #FFFFFF**: Rings
+- [241:1779] **Avenir Next 400 10.0px #FFFFFF**: Earrings
+- [241:1780] **Avenir Next 400 10.0px #FFFFFF**: Chains
+- [241:1781] **Avenir Next 400 10.0px #FFFFFF**: Nose Pins
+- [241:1776] **Avenir Next 700 12.0px #FFFFFF**: Statement Jewellery
+- [241:1782] **Avenir Next 400 10.0px #FFFFFF**: Palm Cuffs
+- [241:1783] **Avenir Next 400 10.0px #FFFFFF**: Webbed Fingers
+- [241:1784] **Avenir Next 400 10.0px #FFFFFF**: Nail Rings
+- [241:1785] **Avenir Next 400 10.0px #FFFFFF**: Ear Cuffs
+- [241:1778] **Avenir Next 700 12.0px #FFFFFF**: Accessories & Add-ons
+- [241:1790] **Avenir Next 400 10.0px #FFFFFF**: Hair Accessories
+- [241:1791] **Avenir Next 400 10.0px #FFFFFF**: Belts
+- [241:1792] **Avenir Next 400 10.0px #FFFFFF**: Sunglasses
+- [241:1793] **Avenir Next 400 10.0px #FFFFFF**: Waist Wear
+- [241:1794] **Avenir Next 400 10.0px #FFFFFF**: Tie Tops
+- [289:2923] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [289:2924] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I289:2926;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:2928] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [289:2929] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I289:2931;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:2933] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [289:2934] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I289:2936;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:2941] **Avenir Next 400 14.0px #FFFFFF**: A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived
+- [289:2942] **Avenir Next 500 25.0px #E4638C**: Naraka
+- [I289:2944;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:2947] **Avenir Next 400 14.0px #FFFFFF**: Harmony earrings go beyond regular jewelry pieces. 
+- [289:2948] **Avenir Next 500 25.0px #E4638C**: Harmony
+- [I289:2950;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:2953] **Avenir Next 400 14.0px #FFFFFF**: Let’s savour the most viscous elixir of them all -
+L O V E
+- [289:2954] **Avenir Next 500 25.0px #E4638C**: Poison
+- [I289:2956;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4348] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [289:4349] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I289:4351;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4353] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [289:4354] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I289:4356;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4358] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [289:4359] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I289:4361;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4363] **Avenir Next 400 14.0px #FFFFFF**: A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived
+- [289:4364] **Avenir Next 500 25.0px #E4638C**: Naraka
+- [I289:4366;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4368] **Avenir Next 400 14.0px #FFFFFF**: Harmony earrings go beyond regular jewelry pieces. 
+- [289:4369] **Avenir Next 500 25.0px #E4638C**: Harmony
+- [I289:4371;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4373] **Avenir Next 400 14.0px #FFFFFF**: Let’s savour the most viscous elixir of them all -
+L O V E
+- [289:4374] **Avenir Next 500 25.0px #E4638C**: Poison
+- [I289:4376;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4385] **Avenir Next 400 16.0px #FFFFFF**: Pick Your Alter Ego
+- [289:4386] **Avenir Next 400 24.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re
+- [289:4807] **Avenir Next 400 16.0px #FFFFFF**: Pick Your Alter Ego
+- [289:4808] **Avenir Next 400 24.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re
+- [289:5504] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [289:5505] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I289:5507;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:5509] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [289:5510] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I289:5512;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:5514] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [289:5515] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I289:5517;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:5519] **Avenir Next 400 14.0px #FFFFFF**: A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived
+- [289:5520] **Avenir Next 500 25.0px #E4638C**: Naraka
+- [I289:5522;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:5524] **Avenir Next 400 14.0px #FFFFFF**: Harmony earrings go beyond regular jewelry pieces. 
+- [289:5525] **Avenir Next 500 25.0px #E4638C**: Harmony
+- [I289:5527;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:5529] **Avenir Next 400 14.0px #FFFFFF**: Let’s savour the most viscous elixir of them all -
+L O V E
+- [289:5530] **Avenir Next 500 25.0px #E4638C**: Poison
+- [I289:5532;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4559] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [289:4560] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I289:4562;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4564] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [289:4565] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I289:4567;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4569] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [289:4570] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I289:4572;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4574] **Avenir Next 400 14.0px #FFFFFF**: A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived
+- [289:4575] **Avenir Next 500 25.0px #E4638C**: Naraka
+- [I289:4577;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4579] **Avenir Next 400 14.0px #FFFFFF**: Harmony earrings go beyond regular jewelry pieces. 
+- [289:4580] **Avenir Next 500 25.0px #E4638C**: Harmony
+- [I289:4582;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4584] **Avenir Next 400 14.0px #FFFFFF**: Let’s savour the most viscous elixir of them all -
+L O V E
+- [289:4585] **Avenir Next 500 25.0px #E4638C**: Poison
+- [I289:4587;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [289:4596] **Avenir Next 400 16.0px #FFFFFF**: The Archive
+- [289:4597] **Avenir Next 400 16.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re
+- [361:4665] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [361:4666] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I361:4668;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4670] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [361:4671] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I361:4673;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4675] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [361:4676] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I361:4678;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4680] **Avenir Next 400 14.0px #FFFFFF**: A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived
+- [361:4681] **Avenir Next 500 25.0px #E4638C**: Naraka
+- [I361:4683;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4685] **Avenir Next 400 14.0px #FFFFFF**: Harmony earrings go beyond regular jewelry pieces. 
+- [361:4686] **Avenir Next 500 25.0px #E4638C**: Harmony
+- [I361:4688;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4690] **Avenir Next 400 14.0px #FFFFFF**: Let’s savour the most viscous elixir of them all -
+L O V E
+- [361:4691] **Avenir Next 500 25.0px #E4638C**: Poison
+- [I361:4693;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4702] **Avenir Next 400 16.0px #FFFFFF**: Pick Your Alter Ego
+- [361:4703] **Avenir Next 400 24.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re
+- [361:4808] **Avenir Next 400 16.0px #FFFFFF**: Pick Your Alter Ego
+- [361:4809] **Avenir Next 400 24.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re
+- [361:4817] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [361:4818] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I361:4820;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4822] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [361:4823] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I361:4825;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4827] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [361:4828] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I361:4830;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4832] **Avenir Next 400 14.0px #FFFFFF**: A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived
+- [361:4833] **Avenir Next 500 25.0px #E4638C**: Naraka
+- [I361:4835;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4837] **Avenir Next 400 14.0px #FFFFFF**: Harmony earrings go beyond regular jewelry pieces. 
+- [361:4838] **Avenir Next 500 25.0px #E4638C**: Harmony
+- [I361:4840;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4842] **Avenir Next 400 14.0px #FFFFFF**: Let’s savour the most viscous elixir of them all -
+L O V E
+- [361:4843] **Avenir Next 500 25.0px #E4638C**: Poison
+- [I361:4845;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4943] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [361:4944] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I361:4946;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4948] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [361:4949] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I361:4951;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4953] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [361:4954] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I361:4956;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4958] **Avenir Next 400 14.0px #FFFFFF**: A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived
+- [361:4959] **Avenir Next 500 25.0px #E4638C**: Naraka
+- [I361:4961;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4963] **Avenir Next 400 14.0px #FFFFFF**: Harmony earrings go beyond regular jewelry pieces. 
+- [361:4964] **Avenir Next 500 25.0px #E4638C**: Harmony
+- [I361:4966;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4968] **Avenir Next 400 14.0px #FFFFFF**: Let’s savour the most viscous elixir of them all -
+L O V E
+- [361:4969] **Avenir Next 500 25.0px #E4638C**: Poison
+- [I361:4971;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:4980] **Avenir Next 400 16.0px #FFFFFF**: The Archive
+- [361:4981] **Avenir Next 400 16.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re
+- [289:5591] **Italiana 400 55.0px #FFFFFF**: Made in Silver
+- [289:5592] **Avenir Next 400 16.0px #FFFFFF**: Crafted with precision using high-quality silver, built to last and evolve with you.
+- [289:5604] **Italiana 400 55.0px #FFFFFF**: Not Just Jewellery
+- [289:5605] **Avenir Next 400 16.0px #FFFFFF**: Designed as objects of expression, not accessories.
+- [289:5643] **Italiana 400 55.0px #FFFFFF**: Rooted in Culture
+- [289:5644] **Avenir Next 400 16.0px #FFFFFF**: Inspired by mythology, reimagined for today.
+- [289:5654] **Italiana 400 55.0px #FFFFFF**: Gender Fluid Design
+- [289:5655] **Avenir Next 400 16.0px #FFFFFF**: Inspired by mythology, reimagined for today.
+- [289:5613] **Italiana 400 55.0px #FFFFFF**: What makes it different?
+- [289:5614] **Avenir Next 400 16.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [289:5619] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [289:5699] **Italiana 400 65.0px #FFFFFF**: What makes it different?
+- [289:5700] **Avenir Next 400 18.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [289:5701] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [289:5712] **Italiana 400 65.0px #FFFFFF**: What makes it different?
+- [289:5713] **Avenir Next 400 18.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [289:5714] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [369:6649] **Italiana 400 45.0px #FFFFFF**: Made in Silver
+- [369:6650] **Avenir Next 400 14.0px #FFFFFF**: Crafted with precision using high-quality silver, built to last and evolve with you.
+- [369:6658] **Italiana 400 45.0px #FFFFFF**: Not Just Jewellery
+- [369:6659] **Avenir Next 400 16.0px #FFFFFF**: Designed as objects of expression, not accessories.
+- [369:6668] **Italiana 400 45.0px #FFFFFF**: Rooted in Culture
+- [369:6669] **Avenir Next 400 16.0px #FFFFFF**: Inspired by mythology, reimagined for today.
+- [371:8145] **Italiana 400 45.0px #FFFFFF**: Gender Fluid Design
+- [371:8147] **Avenir Next 400 16.0px #FFFFFF**: Inspired by mythology, reimagined for today.
+- [369:6704] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [371:8126] **Avenir Next 400 14.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [371:8127] **Italiana 400 42.0px #FFFFFF**: What makes it different?
+- [369:6714] **Italiana 400 42.0px #FFFFFF**: What makes it different?
+- [369:6715] **Avenir Next 400 14.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [369:6716] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [369:6726] **Italiana 400 42.0px #FFFFFF**: What makes it different?
+- [369:6727] **Avenir Next 400 14.0px #FFFFFF**: Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity—crafted for those who 
+- [369:6728] **Avenir Next 400 16.0px #FFFFFF**: OUR HIGHLIGHTS
+- [369:6684] **Italiana 400 55.0px #FFFFFF**: Gender Fluid Design
+- [369:6693] **Avenir Next 400 16.0px #FFFFFF**: Inspired by mythology, reimagined for today.
+- [304:5812] **Avenir Next 400 8.0px #FFFFFF**: Didn’t think I was a jewellery person until this. Now it’s the first thing I reach for before stepping out...
+- [304:5813] **Avenir Next 700 16.0px #E4638C**: Aanya S
+- [312:5822] **Avenir Next 400 12.0px #FFFFFF**: Didn’t think I was a jewellery person until this. Now it’s the first thing I reach for before stepping out...
+- [312:5823] **Avenir Next 700 20.0px #FFFFFF**: Aanya S
+- [371:8183] **Avenir Next 400 8.0px #FFFFFF**: Didn’t think I was a jewellery person until this. Now it’s the first thing I reach for before stepping out...
+- [371:8184] **Avenir Next 700 16.0px #E4638C**: Aanya S
+- [371:8190] **Avenir Next 400 12.0px #FFFFFF**: Didn’t think I was a jewellery person until this. Now it’s the first thing I reach for before stepping out...
+- [371:8191] **Avenir Next 700 20.0px #FFFFFF**: Aanya S
+- [312:5863] **Avenir Next 400 8.0px #FFFFFF**: Wore this once and suddenly every outfit started making more sense. It just hits different...
+- [312:5864] **Avenir Next 700 16.0px #E4638C**: Ritvik Kumar
+- [312:5870] **Avenir Next 400 12.0px #FFFFFF**: Wore this once and suddenly every outfit started making more sense. It just hits different...
+- [312:5871] **Avenir Next 700 20.0px #FFFFFF**: Ritvik Kumar
+- [371:8197] **Avenir Next 400 8.0px #FFFFFF**: Wore this once and suddenly every outfit started making more sense. It just hits different...
+- [371:8198] **Avenir Next 700 16.0px #E4638C**: Ritvik Kumar
+- [371:8204] **Avenir Next 400 12.0px #FFFFFF**: Wore this once and suddenly every outfit started making more sense. It just hits different...
+- [371:8205] **Avenir Next 700 20.0px #FFFFFF**: Ritvik Kumar
+- [312:5877] **Avenir Next 400 8.0px #FFFFFF**: Love how it feels rooted but still so unexpected. It’s not traditional, but it still feels like home...
+- [312:5878] **Avenir Next 700 16.0px #E4638C**: Meher Dhall
+- [312:5884] **Avenir Next 400 12.0px #FFFFFF**: Love how it feels rooted but still so unexpected. It’s not traditional, but it still feels like home...
+- [312:5885] **Avenir Next 700 20.0px #FFFFFF**: Meher Dhall
+- [371:8211] **Avenir Next 400 8.0px #FFFFFF**: Love how it feels rooted but still so unexpected. It’s not traditional, but it still feels like home...
+- [371:8212] **Avenir Next 700 16.0px #E4638C**: Meher Dhall
+- [371:8218] **Avenir Next 400 12.0px #FFFFFF**: Love how it feels rooted but still so unexpected. It’s not traditional, but it still feels like home...
+- [371:8219] **Avenir Next 700 20.0px #FFFFFF**: Meher Dhall
+- [312:5938] **Avenir Next 400 8.0px #FFFFFF**: People keep asking where it’s from—and honestly, I like gatekeeping it a little...
+- [312:5939] **Avenir Next 700 16.0px #E4638C**: Ishaan R
+- [312:5945] **Avenir Next 400 12.0px #FFFFFF**: People keep asking where it’s from—and honestly, I like gatekeeping it a little...
+- [312:5946] **Avenir Next 700 20.0px #FFFFFF**: Ishaan R
+- [371:8225] **Avenir Next 400 8.0px #FFFFFF**: People keep asking where it’s from—and honestly, I like gatekeeping it a little...
+- [371:8226] **Avenir Next 700 16.0px #E4638C**: Ishaan R
+- [371:8232] **Avenir Next 400 12.0px #FFFFFF**: People keep asking where it’s from—and honestly, I like gatekeeping it a little...
+- [371:8233] **Avenir Next 700 20.0px #FFFFFF**: Ishaan R
+- [361:3627] **Avenir Next 500 12.0px #D0D0D0**: Rs. 15,420.00
+- [361:3632] **Mulish 700 20.0px #E4638C**: Chameli Sunglasses
+- [361:3644] **Mulish 400 10.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [361:3553] **Avenir Next 500 12.0px #D0D0D0**: Rs. 15,420.00
+- [361:3558] **Mulish 700 20.0px #E4638C**: Chameli Sunglasses
+- [361:3570] **Mulish 400 10.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [361:3657] **Avenir Next 500 12.0px #D0D0D0**: Rs. 15,420.00
+- [361:3663] **Mulish 700 20.0px #E4638C**: Chameli Sunglasses
+- [361:3675] **Mulish 400 10.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [361:3801] **Avenir Next 500 12.0px #D0D0D0**: Rs. 15,420.00
+- [361:3806] **Mulish 700 20.0px #E4638C**: Chameli Sunglasses
+- [361:3818] **Mulish 400 10.0px #D0D0D0**: The Chameli Sunglasses are known to have a glaring effect on people's judgment.
+- [361:4000] **Avenir Next 500 12.0px #D0D0D0**: Rs. 8,900.00
+- [361:4005] **Mulish 700 20.0px #E4638C**: Agni Nail Ring
+- [361:4017] **Mulish 400 10.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [361:4033] **Avenir Next 500 12.0px #D0D0D0**: Rs. 8,900.00
+- [361:4039] **Mulish 700 20.0px #E4638C**: Agni Nail Ring
+- [361:4051] **Mulish 400 10.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [361:4065] **Avenir Next 500 12.0px #D0D0D0**: Rs. 8,900.00
+- [361:4071] **Mulish 700 20.0px #E4638C**: Agni Nail Ring
+- [361:4083] **Mulish 400 10.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [361:4086] **Avenir Next 500 12.0px #D0D0D0**: Rs. 8,900.00
+- [361:4091] **Mulish 700 20.0px #E4638C**: Agni Nail Ring
+- [361:4103] **Mulish 400 10.0px #D0D0D0**: The Agni ring rests atop the nail hinged segments that allow free finger movement.
+- [361:3868] **Avenir Next 500 12.0px #D0D0D0**: Rs. 23,000.00
+- [361:3873] **Mulish 700 20.0px #E4638C**: Imarti Bangle
+- [361:3885] **Mulish 400 10.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [361:3901] **Avenir Next 500 12.0px #D0D0D0**: Rs. 23,000.00
+- [361:3907] **Mulish 700 20.0px #E4638C**: Imarti Bangle
+- [361:3919] **Mulish 400 10.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [361:3933] **Avenir Next 500 12.0px #D0D0D0**: Rs. 23,000.00
+- [361:3939] **Mulish 700 20.0px #E4638C**: Imarti Bangle
+- [361:3951] **Mulish 400 10.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [361:3954] **Avenir Next 500 12.0px #D0D0D0**: Rs. 23,000.00
+- [361:3959] **Mulish 700 20.0px #E4638C**: Imarti Bangle
+- [361:3971] **Mulish 400 10.0px #D0D0D0**: Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped ‘Imarti’ bangle will hold your gaze.
+- [369:5671] **Avenir Next 400 14.0px #FFFFFF**: Inspired by iconic curves. Designed to turn indulgence into expression.
+- [369:5672] **Avenir Next 500 25.0px #E4638C**: Jalebi
+- [I369:5674;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [369:5676] **Avenir Next 400 14.0px #FFFFFF**: Sharp frames. Sharper presence. See differently. Be seen instantly.
+- [369:5677] **Avenir Next 500 25.0px #E4638C**: Sunglasses
+- [I369:5679;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [369:5681] **Avenir Next 400 14.0px #FFFFFF**: Otherworldly forms. Earth-bound impact. Made for beings who don’t belong.
+- [369:5682] **Avenir Next 500 25.0px #E4638C**: Ancient Aliens
+- [I369:5684;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [369:5686] **Avenir Next 400 14.0px #FFFFFF**: A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived
+- [369:5687] **Avenir Next 500 25.0px #E4638C**: Naraka
+- [I369:5689;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [369:5691] **Avenir Next 400 14.0px #FFFFFF**: Harmony earrings go beyond regular jewelry pieces. 
+- [369:5692] **Avenir Next 500 25.0px #E4638C**: Harmony
+- [I369:5694;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [369:5696] **Avenir Next 400 14.0px #FFFFFF**: Let’s savour the most viscous elixir of them all -
+L O V E
+- [369:5697] **Avenir Next 500 25.0px #E4638C**: Poison
+- [I369:5699;72:694] **Avenir Next 400 16.0px #FFFFFF**: View More
+- [361:5070] **Avenir Next 400 16.0px #FFFFFF**: The Archive
+- [361:5071] **Avenir Next 400 16.0px #FFFFFF**: Not just collections. Different states of expression. Each drop explores a new identity shaped by myth, movement, and re

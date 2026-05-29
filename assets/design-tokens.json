@@ -1,0 +1,75 @@
+{
+  "colors": {
+    "bg": "#0F0F0F",
+    "bgPure": "#000000",
+    "text": "#FFFFFF",
+    "textMuted": "#D0D0D0",
+    "textPlaceholder": "#B3B3B3",
+    "border": "#D9D9D9",
+    "primary": "#E4638C",
+    "gold": "#E0C68A",
+    "goldDark": "#D5C282"
+  },
+  "fonts": {
+    "display": "Italiana",
+    "displayWeights": [400],
+    "sans": "Avenir Next",
+    "sansWeights": [400, 500, 600, 700],
+    "accent": "Mulish",
+    "accentWeights": [400, 500, 700],
+    "mono": "Poppins"
+  },
+  "type": {
+    "hero": { "family": "Italiana", "weight": 400, "size": 65, "color": "#E4638C", "use": "Wear your Subversion" },
+    "h2": { "family": "Italiana", "weight": 400, "size": 65, "color": "#FFFFFF", "use": "Built from mythology…, Subscribe to Newsletter, Jewellery lived in…" },
+    "heroSub": { "family": "Avenir Next", "weight": 400, "size": 14, "color": "#FFFFFF" },
+    "sectionLabel": { "family": "Avenir Next", "weight": 400, "size": 16, "color": "#FFFFFF", "use": "NEW ARRIVALS / WHY WE EXIST / AS WORN / OUR HIGHLIGHTS" },
+    "productTitle": { "family": "Mulish", "weight": 700, "size": 24, "color": "#E4638C" },
+    "productDesc": { "family": "Mulish", "weight": 400, "size": 12, "color": "#D0D0D0" },
+    "price": { "family": "Avenir Next", "weight": 500, "size": 14, "color": "#D0D0D0" },
+    "collectionTitle": { "family": "Avenir Next", "weight": 500, "size": 25, "color": "#E4638C" },
+    "navItem": { "family": "Avenir Next", "weight": 400, "size": 12, "color": "#FFFFFF" },
+    "ctaButton": { "family": "Avenir Next", "weight": 700, "size": 11, "color": "#FFFFFF", "use": "Discover Our Jewellery" },
+    "footerHeading": { "family": "Avenir Next", "weight": 600, "size": 16, "color": "#E4638C", "use": "Get in Touch / Services" },
+    "testimonialName": { "family": "Avenir Next", "weight": 700, "size": 16, "color": "#E4638C" },
+    "testimonialQuote": { "family": "Avenir Next", "weight": 400, "size": 8, "color": "#FFFFFF" },
+    "phone": { "family": "Poppins", "weight": 400, "size": 12, "color": "#FFFFFF" }
+  },
+  "designerNotes": [
+    "Lit the Jewellery on Hover (featured products glow on hover)",
+    "Hover the mouse and the color of the stones will change (toggle to gold)",
+    "On scroll the size of the logo becomes bigger",
+    "The product can be video — See it in action",
+    "Scroll the product in the PLP section itself",
+    "Free hanging of the products all over the page and you can click and go to the PDP (The Archive section)",
+    "Keep the lotus constant while scrolling (highlights section)"
+  ],
+  "footerContact": {
+    "address": "Shop No. 3, 43, Forbes St, behind Rhythm House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001",
+    "phone": "+91 8302074284",
+    "email": "info@bhavyaramesh.com"
+  },
+  "navigation": {
+    "primary": ["Jewellery", "The Archive", "Gifts", "The BR Community", "Our Atelier", "BR Journal"],
+    "jewelleryMega": ["GilGa", "Glarekillers", "Darlings", "POISON", "Bhavya x Rosh - Nail Rings", "Necklaces", "Ancient Aliens", "Jalebi", "Earrings", "Chameli Bars", "HARMONY"]
+  },
+  "collections": [
+    { "name": "Jalebi", "tagline": "Inspired by iconic curves. Designed to turn indulgence into expression." },
+    { "name": "Sunglasses", "tagline": "Sharp frames. Sharper presence. See differently. Be seen instantly." },
+    { "name": "Ancient Aliens", "tagline": "Otherworldly forms. Earth-bound impact. Made for beings who don't belong." },
+    { "name": "Naraka", "tagline": "A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived" },
+    { "name": "Harmony", "tagline": "Harmony earrings go beyond regular jewelry pieces." },
+    { "name": "Poison", "tagline": "Let's savour the most viscous elixir of them all - L O V E" }
+  ],
+  "featuredProducts": [
+    { "name": "Chameli Sunglasses", "price": "Rs. 15,420.00", "desc": "The Chameli Sunglasses are known to have a glaring effect on people's judgment." },
+    { "name": "Agni Nail Ring", "price": "Rs. 8,900.00", "desc": "The Agni ring rests atop the nail hinged segments that allow free finger movement." },
+    { "name": "Imarti Bangle", "price": "Rs. 23,000.00", "desc": "Inspired by the big cousin of the ubiquitous jalebi, this circular flower-shaped 'Imarti' bangle will hold your gaze." }
+  ],
+  "testimonials": [
+    { "name": "Aanya S", "quote": "Didn't think I was a jewellery person until this. Now it's the first thing I reach for before stepping out…" },
+    { "name": "Ritvik Kumar", "quote": "Wore this once and suddenly every outfit started making more sense. It just hits different…" },
+    { "name": "Meher Dhall", "quote": "Love how it feels rooted but still so unexpected. It's not traditional, but it still feels like home…" },
+    { "name": "Ishaan R", "quote": "People keep asking where it's from — and honestly, I like gatekeeping it a little…" }
+  ]
+}

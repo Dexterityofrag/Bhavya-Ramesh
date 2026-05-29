@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bhavya Ramesh — Wear your Subversion</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Mulish:wght@400;500;700&family=Poppins:wght@400;500&display=swap">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============== NAV ============== -->
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#" aria-label="Bhavya Ramesh">
+    <img src="assets/img/logo.png" alt="" id="navLogo">
+  </a>
+
+  <nav class="nav__primary" aria-label="Primary">
+    <ul>
+      <li class="has-mega"><a href="#">Jewellery</a>
+        <div class="mega" role="menu">
+          <ul>
+            <li><a href="#">Necklaces</a></li>
+            <li><a href="#">Ancient Aliens</a></li>
+            <li><a href="#">Jalebi</a></li>
+            <li><a href="#">Earrings</a></li>
+            <li><a href="#">Chameli Bars</a></li>
+            <li><a href="#">HARMONY</a></li>
+            <li><a href="#">POISON</a></li>
+            <li><a href="#">Bhavya x Rosh — Nail Rings</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="#">The Archive</a></li>
+      <li><a href="#">Gifts</a></li>
+      <li><a href="#">The BR Community</a></li>
+      <li><a href="#">Our Atelier</a></li>
+      <li><a href="#">BR Journal</a></li>
+    </ul>
+  </nav>
+
+  <div class="nav__icons">
+    <button aria-label="Search"><img src="assets/icons/search.svg" alt=""></button>
+    <button aria-label="Account"><img src="assets/icons/account_circle.svg" alt=""></button>
+    <button aria-label="Cart"><img src="assets/icons/add_shopping_cart.svg" alt=""></button>
+  </div>
+</header>
+
+<!-- ============== HERO ============== -->
+<section class="hero">
+  <video class="hero__video" autoplay muted loop playsinline poster="assets/img/hero-bg.png">
+    <source src="assets/video/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero__overlay"></div>
+
+  <div class="hero__inner">
+    <div class="hero__text">
+      <h1 class="hero__title">
+        <span class="g">Wear your</span><br>
+        <span class="g">Subversion</span>
+      </h1>
+      <p class="hero__sub">Sculptural artifacts designed to be lived in. Forget the rules of gender; embrace the weight of identity.</p>
+      <a class="cta cta--pink" href="#">
+        Discover Our Jewellery
+        <img src="assets/icons/arrow_outward.svg" alt="">
+      </a>
+    </div>
+  </div>
+
+  <div class="hero__labels">
+    <span>New Arrivals</span>
+    <span>Why We Exist</span>
+  </div>
+</section>
+
+<!-- ============== FEATURED + ABOUT ============== -->
+<section class="ftr">
+  <div class="ftr__col ftr__col--left">
+    <article class="prodcard" id="prodcard">
+      <div class="prodcard__head">
+        <span class="prodcard__stars" aria-label="5 stars">★★★★★</span>
+        <button class="prodcard__add" aria-label="Add to cart">
+          <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="prodcard__art">
+        <img class="prodcard__variant prodcard__variant--silver" src="assets/img/chameli-silver-cutout.png" alt="Chameli Sunglasses — silver">
+        <img class="prodcard__variant prodcard__variant--gold"   src="assets/img/chameli-gold-cutout.png"   alt="Chameli Sunglasses — gold">
+      </div>
+      <div class="prodcard__foot">
+        <div class="prodcard__row">
+          <h3 class="prodcard__name">Chameli Sunglasses</h3>
+          <label class="toggle" aria-label="Toggle silver / gold">
+            <input type="checkbox" class="toggle__input">
+            <span class="toggle__track"><span class="toggle__thumb"></span></span>
+          </label>
+        </div>
+        <p class="prodcard__desc">The Chameli Sunglasses are known to have a glaring effect on people's judgment.</p>
+        <p class="prodcard__price">Rs. 15,420.00</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="ftr__col ftr__col--right">
+    <h2 class="display ftr__title">Built from mythology.<br>Designed for now.</h2>
+    <div class="about">
+      <img class="about__img" src="assets/img/founder.png" alt="Bhavya Ramesh">
+      <p class="about__copy">Established in 2018, Bhavya Ramesh is dedicated to the artistry of traditional jewelry making. Led by founder Bhavya Ramesh, we prioritize the human touch, supporting local artisans who craft each piece with meticulous attention to detail, ensuring that our jewelry is not only desirable but also meant to be cherished and passed down through generations.</p>
+    </div>
+    <a class="arrow-out" href="#" aria-label="Learn more">
+      <img src="assets/icons/arrow_outward.svg" alt="">
+    </a>
+  </div>
+
+  <div class="ftr__eyebrows">
+    <span>01 / New Arrivals</span>
+    <span>02 / Why We Exist</span>
+  </div>
+</section>
+
+<!-- ============== ARCHIVE (scroll-driven, 3-state) ============== -->
+<!-- Figma's tap interaction becomes scroll: floats only → floats + heading → small floats + collection grid -->
+<section class="archive" id="archive">
+  <div class="archive__sticky">
+
+    <div class="archive__floats" id="archiveFloats">
+      <a href="#" class="f f--mermaid"  style="--x:40%; --y:42%; --w:280px; --x1:13%; --y1:40%;"><img src="assets/img/archive-6.png" alt="Mermaid necklace"></a>
+      <a href="#" class="f f--skull"    style="--x:18%; --y:30%; --w:170px; --x1:9%;  --y1:64%;"><img src="assets/img/archive-2.png" alt="Skull ring"></a>
+      <a href="#" class="f f--shades"   style="--x:11%; --y:72%; --w:200px; --x1:11%; --y1:86%;"><img src="assets/img/chameli-silver-cutout.png" alt="Chameli Sunglasses"></a>
+      <a href="#" class="f f--beaded"   style="--x:78%; --y:40%; --w:200px; --x1:88%; --y1:40%;"><img src="assets/img/archive-4.png" alt="Beaded necklace"></a>
+      <a href="#" class="f f--earrings" style="--x:58%; --y:64%; --w:115px; --x1:82%; --y1:64%;"><img src="assets/img/archive-8.png" alt="Dagger earrings"></a>
+      <a href="#" class="f f--dagger"   style="--x:92%; --y:66%; --w:125px; --x1:94%; --y1:66%;"><img src="assets/img/archive-8.png" alt="Dagger pendant"></a>
+    </div>
+
+    <div class="archive__copy" id="archiveCopy">
+      <p class="eyebrow">The Archive</p>
+      <p class="archive__lede">Not just collections. Different states of <em>expression</em>. Each drop explores a <em>new identity</em> shaped by myth, movement, and rebellion. Find the one that feels like you.</p>
+    </div>
+
+    <div class="archive__nav" aria-hidden="true">
+      <button class="archive__arrow" type="button"><img src="assets/icons/arrow_back_ios_new.svg" alt=""></button>
+      <button class="archive__arrow" type="button"><img src="assets/icons/arrow_left_alt.svg" alt="" style="transform:scaleX(-1)"></button>
+    </div>
+
+    <div class="archive__grid" id="archiveGrid">
+      <a class="coll" href="#"><img src="assets/img/collection-jalebi.png" alt=""><h3>Jalebi</h3><p>Inspired by iconic curves. Designed to turn indulgence into expression.</p><span class="vm">View More</span></a>
+      <a class="coll" href="#"><img src="assets/img/collection-sunglasses.png" alt=""><h3>Sunglasses</h3><p>Sharp frames. Sharper presence. See differently. Be seen instantly.</p><span class="vm">View More</span></a>
+      <a class="coll" href="#"><img src="assets/img/collection-ancient-aliens.jpg" alt=""><h3>Ancient Aliens</h3><p>Otherworldly forms. Earth-bound impact. Made for beings who don't belong.</p><span class="vm">View More</span></a>
+      <a class="coll" href="#"><img src="assets/img/collection-naraka.png" alt=""><h3>Naraka</h3><p>A moment of crisis turned into a lifetime. In Yamaloka I now reside, in Naraka I have arrived.</p><span class="vm">View More</span></a>
+    </div>
+
+    <!-- scroll progress indicator -->
+    <div class="archive__dots" aria-hidden="true">
+      <span data-step="0"></span>
+      <span data-step="1"></span>
+      <span data-step="2"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== HIGHLIGHTS (scroll-pinned, lotus stays constant) ============== -->
+<!-- Designer note: "Keep the lotus constant while scrolling" — Figma tap becomes scroll on the site -->
+<section class="hl" id="hl">
+  <div class="hl__sticky">
+
+    <div class="hl__lotus" aria-hidden="true">
+      <img src="assets/img/lotus.png" alt="">
+    </div>
+
+    <div class="hl__panels">
+
+      <!-- panel 0: intro -->
+      <div class="hl__panel hl__panel--intro is-active" data-panel="0">
+        <p class="eyebrow">Our Highlights</p>
+        <h2 class="display">What makes it different?</h2>
+        <p class="hl__lede">Nothing here is accidental. Each design is a collision of heritage, experimentation, and identity — crafted for those who refuse to disappear.</p>
+      </div>
+
+      <!-- panel 1: Made in Silver (copy left, product right) -->
+      <div class="hl__panel hl__panel--art-right" data-panel="1">
+        <div class="hl__copy">
+          <h3>Made in Silver</h3>
+          <p>Crafted with precision using high-quality silver, built to last and evolve with you.</p>
+        </div>
+        <div class="hl__art hl__art--product">
+          <img src="assets/img/chameli-silver-cutout.png" alt="">
+        </div>
+      </div>
+
+      <!-- panel 2: Not Just Jewellery (photo bleeds left, copy right) -->
+      <div class="hl__panel hl__panel--photo-left" data-panel="2">
+        <div class="hl__art hl__art--photo">
+          <img src="assets/img/highlight-not-just-jewellery.png" alt="">
+        </div>
+        <div class="hl__copy">
+          <h3>Not Just<br>Jewellery</h3>
+          <p>Designed as objects of expression, not accessories.</p>
+        </div>
+      </div>
+
+      <!-- panel 3: Rooted in Culture (photo bleeds left, copy right) -->
+      <div class="hl__panel hl__panel--photo-left" data-panel="3">
+        <div class="hl__art hl__art--photo">
+          <img src="assets/img/highlight-rooted-in-culture.png" alt="">
+        </div>
+        <div class="hl__copy">
+          <h3>Rooted in Culture</h3>
+          <p>Inspired by mythology, reimagined for today.</p>
+        </div>
+      </div>
+
+      <!-- panel 4: Gender Fluid Design (heading top, photo full-bleed) -->
+      <div class="hl__panel hl__panel--photo-full" data-panel="4">
+        <div class="hl__art hl__art--photo">
+          <img src="assets/img/highlight-gender-fluid.png" alt="">
+        </div>
+        <div class="hl__copy">
+          <h3>Gender Fluid Design</h3>
+          <p>Inspired by mythology, reimagined for today.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- scroll progress dots -->
+    <div class="hl__dots" aria-hidden="true">
+      <span data-step="0"></span>
+      <span data-step="1"></span>
+      <span data-step="2"></span>
+      <span data-step="3"></span>
+      <span data-step="4"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== AS WORN ============== -->
+<section class="aswon">
+  <div class="aswon__head">
+    <div>
+      <p class="eyebrow">As Worn</p>
+      <h2 class="display">Jewellery, lived in and<br>made your own.</h2>
+    </div>
+    <div class="aswon__intro">
+      <p>From everyday moments to standout fits — this is how the pieces come alive.</p>
+      <p><strong>Tag @bhavyaramesh</strong> and show us how you wear it.</p>
+    </div>
+  </div>
+
+  <div class="aswon__grid">
+    <figure class="aswon__card">
+      <img src="assets/img/community-1-aanya.png" alt="Aanya S">
+      <div class="aswon__social" aria-hidden="true">
+        <a href="#"><img src="assets/img/social-facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="assets/img/social-youtube.png" alt="YouTube"></a>
+        <a href="#"><img src="assets/img/social-instagram.png" alt="Instagram"></a>
+      </div>
+      <figcaption>
+        <h4>Aanya S</h4>
+        <p>Didn't think I was a jewellery person until this. Now it's the first thing I reach for before stepping out…</p>
+      </figcaption>
+    </figure>
+    <figure class="aswon__card">
+      <img src="assets/img/community-2-ritvik.png" alt="Ritvik Kumar">
+      <div class="aswon__social" aria-hidden="true">
+        <a href="#"><img src="assets/img/social-facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="assets/img/social-youtube.png" alt="YouTube"></a>
+        <a href="#"><img src="assets/img/social-instagram.png" alt="Instagram"></a>
+      </div>
+      <figcaption>
+        <h4>Ritvik Kumar</h4>
+        <p>Wore this once and suddenly every outfit started making more sense. It just hits different…</p>
+      </figcaption>
+    </figure>
+    <figure class="aswon__card">
+      <img src="assets/img/community-3-meher.png" alt="Meher Dhall">
+      <div class="aswon__social" aria-hidden="true">
+        <a href="#"><img src="assets/img/social-facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="assets/img/social-youtube.png" alt="YouTube"></a>
+        <a href="#"><img src="assets/img/social-instagram.png" alt="Instagram"></a>
+      </div>
+      <figcaption>
+        <h4>Meher Dhall</h4>
+        <p>Love how it feels rooted but still so unexpected. It's not traditional, but it still feels like home…</p>
+      </figcaption>
+    </figure>
+    <figure class="aswon__card">
+      <img src="assets/img/community-4-ishaan.png" alt="Ishaan R">
+      <div class="aswon__social" aria-hidden="true">
+        <a href="#"><img src="assets/img/social-facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="assets/img/social-youtube.png" alt="YouTube"></a>
+        <a href="#"><img src="assets/img/social-instagram.png" alt="Instagram"></a>
+      </div>
+      <figcaption>
+        <h4>Ishaan R</h4>
+        <p>People keep asking where it's from — and honestly, I like gatekeeping it a little…</p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <a class="view-more" href="#">View More</a>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="foot">
+  <div class="foot__shine" aria-hidden="true">SHINE&nbsp;ON</div>
+
+  <div class="foot__grid">
+    <div class="foot__col foot__col--news">
+      <h2 class="display">Subscribe to<br>Newsletter</h2>
+      <p>Exciting news and inspiration on all things lighting — straight to your inbox.</p>
+      <form class="foot__form" onsubmit="event.preventDefault();">
+        <input type="email" placeholder="EMAIL" required>
+        <button type="submit">SUBMIT</button>
+      </form>
+      <label class="foot__privacy"><input type="checkbox"> I accept the <a href="#">privacy policy</a></label>
+    </div>
+
+    <div class="foot__col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Jewellery</a></li>
+        <li><a href="#">The Archive</a></li>
+        <li><a href="#">Client Diaries</a></li>
+        <li><a href="#">Style Guide</a></li>
+        <li><a href="#">Our Crafts</a></li>
+        <li><a href="#">Blogs</a></li>
+      </ul>
+    </div>
+
+    <div class="foot__col foot__col--touch">
+      <h4>Get in Touch</h4>
+      <address>Shop No. 3, 43, Forbes St, behind<br>Rhythm House, Kala Ghoda, Fort,<br>Mumbai, Maharashtra 400001</address>
+      <p class="foot__contact">
+        <svg viewBox="0 0 24 24" width="14" height="14"><path d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.3 1.1.4 2.3.5 3.5.5.6 0 1.1.5 1.1 1.1V20c0 .6-.5 1.1-1.1 1.1C9.6 21.1 2.9 14.4 2.9 6.1 2.9 5.5 3.4 5 4 5h3.5C8.1 5 8.6 5.5 8.6 6.1c0 1.2.2 2.4.5 3.5.1.4 0 .7-.3 1l-2.2 2.2z" fill="currentColor"/></svg>
+        +91 8302074284
+      </p>
+      <p class="foot__contact">
+        <svg viewBox="0 0 24 24" width="14" height="14"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+        <a href="mailto:info@bhavyaramesh.com">info@bhavyaramesh.com</a>
+      </p>
+      <div class="foot__social">
+        <a href="#" aria-label="Instagram"><img src="assets/img/social-instagram.png" alt=""></a>
+        <a href="#" aria-label="Facebook"><img src="assets/img/social-facebook.png" alt=""></a>
+        <a href="#" aria-label="YouTube"><img src="assets/img/social-youtube.png" alt=""></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
